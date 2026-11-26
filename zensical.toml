@@ -1,18 +1,16 @@
 [project]
-site_url = "https://www.example.com/"
-site_name = "Documentation"
-# site_description = "Your project description"
-# site_author = "Your name"
-
-# copyright = "Copyright &copy; 2026 Your name"
-
-# repo_url = "https://github.com/user/repo"
-# repo_name = "user/repo"
-# edit_uri = "edit/main/docs/"
+site_url = "https://garymorain.github.io/institute-resources/"
+site_name = "Starkville and Tupelo Institute of Religion"
+site_description = "Class resources, scripture study guides, and lesson notes for YSA Institute classes in Starkville and Tupelo."
 
 nav = [
-  { "Get started" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+  { "Home" = "index.md" },
+  { "Doctrines of the Gospel (Religion 430)" = [
+    "rel-430-doctrines-of-the-gospel/index.md",
+    { "Starkville Schedule (Spring 2027)" = "rel-430-doctrines-of-the-gospel/starkville-schedule.md" },
+    { "Tupelo Schedule (Spring 2027)" = "rel-430-doctrines-of-the-gospel/tupelo-schedule.md" },
+    { "Lesson 1: Divine Truth" = "rel-430-doctrines-of-the-gospel/lesson-01.md" },
+  ] },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -54,8 +52,8 @@ features = [
 
 # logo = "assets/logo.png"
 
-# [project.theme.icon]
-# logo = "lucide/smile"
+[project.theme.icon]
+logo = "lucide/book-open"
 
 # [project.theme.font]
 # text = "Inter"
