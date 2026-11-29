@@ -1,69 +1,129 @@
 ---
 icon: lucide/book-open
+title: "Lesson 1: Divine Truth"
 ---
 
-# Lesson 1: Divine Truth
+<div class="lesson-hero" markdown>
+<span class="lesson-hero__eyebrow">Doctrines of the Gospel · Religion 430 · Lesson 1</span>
 
-*Course: [Doctrines of the Gospel (Religion 430)](index.md)*
+# Divine Truth
+
+Part of [Doctrines of the Gospel (Religion 430)](index.md) — discovering eternal truth, recognizing God's voice, and navigating a noisy world with faith.
+</div>
+
+## What Is Truth?
+
+<div class="grid cards" markdown>
+
+-   :material-lightbulb-on-outline:{ .lg .middle } **Scriptural Definition**
+
+    ---
+
+    The scriptures define truth as knowledge of things as they are, and as they were, and as they are to come ([D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" }). Truth also refers to light and revelation from heaven.
+
+    [:octicons-link-external-16: Guide to the Scriptures: Truth](https://beta.churchofjesuschrist.org/study/scriptures/gs/truth?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-shield-star-outline:{ .lg .middle } **A God of Truth**
+
+    ---
+
+    Your Heavenly Father is a God of truth. He is all-knowing. All truth comes from Him and leads to Him. You show that you value truth as you seek learning, live with integrity, and bravely stand for what you know is right—even if you have to stand alone.
+
+    [:octicons-link-external-16: For the Strength of Youth: Truth Will Make You Free](https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/11-truth-will-make-you-free?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+</div>
+
+<div class="editorial-callout" markdown>
+<div class="editorial-callout__label">Discerning Truth in a Noisy World</div>
 
 Our world is filled with differing views and opinions. Sometimes it is difficult to know who or what to believe. President Dieter F. Uchtdorf, while serving in the First Presidency, said: “Never in the history of the world have we had easier access to more information—some of it true, some of it false, and much of it partially true. Consequently, never in the history of the world has it been more important to learn how to correctly discern between truth and error.”[^1] By seeking reliable sources[^2] and relying on the Spirit’s guidance, we can discern what is true and what is not.
 
-## Lesson Objectives
+[:octicons-link-external-16: Read more at Gospel Study Guide: Truth](https://beta.churchofjesuschrist.org/study/manual/gospel-topics/truth-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
+</div>
 
-- Define **truth** from an eternal, gospel perspective.
-- Explore how **obedience**, **study**, and **faith** invite greater light and understanding through the Holy Ghost.
-- Identify one practical way to measure daily decisions against eternal truth this week.
+## Prophetic Teachings on Truth
 
-## Doctrinal Outline
+Select a teaching below to explore how modern prophets connect faith, study, science, and established doctrine.
 
-### A. Divine truth is absolute, eternal, and unchanging.
+=== "President Oaks · Two Methods"
 
-1. Truth is the “knowledge of things as they are, and as they were, and as they are to come” ([D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" }; see also [Jacob 4:13](https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p13#p13){ target="_blank" rel="noopener noreferrer" }).
-2. Truth was not created or made; it is eternal, unchanging, and has no end ([D&C 1:37–39](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=eng&id=p37-p39#p37){ target="_blank" rel="noopener noreferrer" }; [88:66](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p66#p66){ target="_blank" rel="noopener noreferrer" }; [93:29](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29#p29){ target="_blank" rel="noopener noreferrer" }).
-3. Truth is compared in the scriptures to light and revelation from heaven ([Psalm 85:11](https://www.churchofjesuschrist.org/study/scriptures/ot/ps/85?lang=eng&id=p11#p11){ target="_blank" rel="noopener noreferrer" }; [D&C 84:45](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=eng&id=p45#p45){ target="_blank" rel="noopener noreferrer" }; [88:66–67](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p66-p67#p66){ target="_blank" rel="noopener noreferrer" }; [93:36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p36#p36){ target="_blank" rel="noopener noreferrer" }).
+    <div class="prophetic-quote">
+    “We are grateful to know that there are two methods of gaining needed knowledge: (1) the evolving disclosures of man through the scientific method and digital information, which may be inaccurate, and (2) the truths discovered through the spiritual method, which begins with faith in God and relies on scriptures, inspired teaching, and personal revelation. There is no ultimate conflict between knowledge obtained by these different methods because God, our omnipotent Eternal Father, knows all truth and expects us to learn by both methods.”
+    </div>
 
-### B. God is the source of all eternal truth and reveals it to His children.
+    <p class="prophetic-attribution" markdown>
+    **President Dallin H. Oaks** — “[The Gospel of Jesus Christ is for All](https://www.churchofjesuschrist.org/study/general-conference/2026/10/49oaks?lang=eng#:~:text=We%20are%20grateful,by%20both%20methods.){ target="_blank" rel="noopener noreferrer" },” October 2026 general conference
+    </p>
 
-1. Heavenly Father is a God of truth and is all-knowing; all things are known by Him ([Ether 3:12](https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng&id=p12#p12){ target="_blank" rel="noopener noreferrer" }; [Mosiah 4:9](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/4?lang=eng&id=p9#p9){ target="_blank" rel="noopener noreferrer" }; [2 Nephi 9:20](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/9?lang=eng&id=p20#p20){ target="_blank" rel="noopener noreferrer" }).
-2. Jesus Christ is the embodiment of truth—He declared, “I am the way, the truth, and the life” ([John 14:6](https://www.churchofjesuschrist.org/study/scriptures/nt/john/14?lang=eng&id=p6#p6){ target="_blank" rel="noopener noreferrer" }). He received a fulness of truth and cannot lie ([Ether 3:12](https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=eng&id=p12#p12){ target="_blank" rel="noopener noreferrer" }; [D&C 93:26](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p26#p26){ target="_blank" rel="noopener noreferrer" }).
-3. God reveals truth through a network of revelatory relationships—through the Holy Ghost, the scriptures, and living prophets ([1 Corinthians 2:9–10, 14](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2?lang=eng&id=p9-p10,p14#p9){ target="_blank" rel="noopener noreferrer" }; [Moroni 10:4–5](https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/10?lang=eng&id=p4-p5#p4){ target="_blank" rel="noopener noreferrer" }; [D&C 1:37–38](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=eng&id=p37-p38#p37){ target="_blank" rel="noopener noreferrer" }).
+=== "President Oaks · Science & Revelation"
 
-### C. Seeking truth through study and by faith can lead us to spiritual safety.
+    <div class="prophetic-quote">
+    “Elder Richard L. Evans had a good answer for those who are caught off balance by some scientific evidence that seems to be contrary to what we interpret from the scriptures: ‘There may be some seeming discrepancies. Do not worry about them. Eternity is a long time. I have a great respect for learning, for academic endeavor and the university atmosphere. . . . I have a great respect for science and scientists and for the search for truth. But remember this: science after all (even when it is true and final and factual) is simply man’s discovering of a few things that God already knows and controls in his ordering of the universe. . . . God has not told us all he knows. We believe in continuous revelation. Be patient. Keep humble and balanced in all things.’”
+    </div>
 
-1. We receive more truth “line upon line” as we keep God’s commandments and act on the truth we already have, and all blessings are predicated upon obedience to law ([2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" }; [D&C 93:11–13, 26–28](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p11-p13,p26-p28#p11){ target="_blank" rel="noopener noreferrer" }; [D&C 130:20–21](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=eng&id=p20-p21#p20){ target="_blank" rel="noopener noreferrer" }).
-2. Seeking learning by study and by faith helps us reject evil and protects us from deception and the adversary’s efforts to turn our hearts from truth ([D&C 50:23–25](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/50?lang=eng&id=p23-p25#p23){ target="_blank" rel="noopener noreferrer" }; [78:10](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/78?lang=eng&id=p10#p10){ target="_blank" rel="noopener noreferrer" }; [88:118](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p118#p118){ target="_blank" rel="noopener noreferrer" }; [93:37, 39](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p37,p39#p37){ target="_blank" rel="noopener noreferrer" }).
-3. Following Christ and living with integrity allows the truth to make us free, brings peace and self-respect, and prepares us for eternal life ([John 8:31–32](https://www.churchofjesuschrist.org/study/scriptures/nt/john/8?lang=eng&id=p31-p32#p31){ target="_blank" rel="noopener noreferrer" }; [2 Nephi 31:19–21](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=eng&id=p19-p21#p19){ target="_blank" rel="noopener noreferrer" }; [D&C 124:15](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=eng&id=p15#p15){ target="_blank" rel="noopener noreferrer" }; [130:18](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=eng&id=p18#p18){ target="_blank" rel="noopener noreferrer" }).
-4. Not all truths are of equal importance; the foundational truths of the gospel center on Jesus Christ, His teachings, His atoning sacrifice, and His Resurrection ([2 Nephi 2:6–7](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2?lang=eng&id=p6-p7#p6){ target="_blank" rel="noopener noreferrer" }; [31:15, 21](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/31?lang=eng&id=p15,p21#p15){ target="_blank" rel="noopener noreferrer" }).
-5. Heavenly Father wants us to always be learning—both spiritual truths and secular knowledge—so we can expand our minds, serve others, and become more like Him ([D&C 88:77–80, 118](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p77-p80,p118#p77){ target="_blank" rel="noopener noreferrer" }; [93:36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p36#p36){ target="_blank" rel="noopener noreferrer" }).
+    <p class="prophetic-attribution" markdown>
+    **President Dallin H. Oaks** — “[Coming Closer to Jesus Christ](https://speeches.byu.edu/talks/dallin-h-oaks/coming-closer-to-jesus-christ/#:~:text=Elder%20Richard%20L,things.12){ target="_blank" rel="noopener noreferrer" },” BYU Devotional, February 10, 2026
+    </p>
 
-## Study & Discussion
+=== "Elder Andersen · Established Doctrine"
 
-1. How does the Lord's definition of truth in **Doctrine and Covenants 93:24** differ from how the world often talks about truth?
-2. According to **John 8:31–32** and **Doctrine and Covenants 93:28**, what role does *keeping the commandments* play in recognizing and receiving truth?
-3. How can we combine academic or secular learning with spiritual revelation as counseled in **Doctrine and Covenants 88:118**?
+    <div class="prophetic-quote">
+    “A few question their faith when they find a statement made by a Church leader decades ago that seems incongruent with our doctrine. There is an important principle that governs the doctrine of the Church. The doctrine is taught by all 15 members of the First Presidency and Quorum of the Twelve. It is not hidden in an obscure paragraph of one talk. True principles are taught frequently and by many. Our doctrine is not difficult to find.”
+    </div>
 
-??? question "Personal Reflection Prompts"
+    <p class="prophetic-attribution" markdown>
+    **Elder Neil L. Andersen** — “[Trial of Your Faith](https://www.churchofjesuschrist.org/study/general-conference/2012/10/trial-of-your-faith?lang=eng#:~:text=A%20few%20question,difficult%20to%20find.){ target="_blank" rel="noopener noreferrer" },” October 2012 general conference
+    </p>
 
-    Take a few quiet minutes to ponder or write down your thoughts:
+## Video Series
 
-    - Where in your life have you experienced the freedom that comes from living gospel truth?
-    - What questions are you hoping to explore with the Lord during our Religion 430 class this semester?
+<div class="video-feature" markdown>
+<div class="editorial-callout__label">Elder Gerrit W. Gong · Featured Series</div>
 
-## Invitation to Act
+### Hearing God's Voice in an Age of Artificial Intelligence
 
-!!! tip "This Week's Challenge"
+As I visit people in over a hundred countries, I find everywhere a deep love of humanity, an appreciation for life and learning, and a commitment to every individual’s potential for personal growth.
 
-    Read [Chapter 1: Divine Truth](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual/1-divine-truth?lang=eng){ target="_blank" rel="noopener noreferrer" } in the *Doctrines of the Gospel Student Manual*. Highlight one scripture or prophetic quote that stands out to you, and come prepared to share why it matters in your life today.
+Everywhere I also find deep concern about AI, a defining issue of our time. The “internet of things” is becoming the “artificial intelligence of things.” Everything is becoming connected—our phones, watches, doorbells, cars, factories, energy grids—virtually everything around us is collecting and communicating, and that information is being interpreted, analyzed, and acted upon.
 
-## Church Website Links & Study Helps
+I want to be clear about real challenges and concerns, but I also want to talk about AI from a perspective of faith and hope. I want AI and related technologies to change our world for the better—to narrow digital divides; to expand human flourishing; and to enhance faith, moral clarity, human meaning, and possibility.
 
-!!! info "Official Church Resources"
+In this transformative era, I invite us to remember signpost truths:
 
-    - [Truth — Topics and Questions Study Guide](https://beta.churchofjesuschrist.org/study/manual/gospel-topics/truth-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" } — Gospel study guide on discovering and discerning eternal truth
-    - [Guide to the Scriptures: Truth](https://beta.churchofjesuschrist.org/study/scriptures/gs/truth?lang=eng){ target="_blank" rel="noopener noreferrer" } — Scripture references and definitions for truth
-    - [Chapter 1: Divine Truth — Doctrines of the Gospel Student Manual](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual/1-divine-truth?lang=eng){ target="_blank" rel="noopener noreferrer" } — Chapter reading, doctrinal outline, and prophetic statements
-    - [Gospel Library: Scriptures](https://www.churchofjesuschrist.org/study/scriptures?lang=eng){ target="_blank" rel="noopener noreferrer" } — Read and cross-reference the standard works
-    - [General Conference](https://www.churchofjesuschrist.org/study/general-conference?lang=eng){ target="_blank" rel="noopener noreferrer" } — Search recent talks by prophets and apostles on truth and discipleship
+<div class="grid cards" markdown>
+
+-   :material-account-group-outline:{ .lg .middle } **Moral Agency & Covenant Community**
+
+    ---
+
+    As children of a loving God, we possess moral agency and the capacity for covenant community.
+
+-   :material-compass-outline:{ .lg .middle } **Accountability & Growth**
+
+    ---
+
+    We are responsible and accountable for our choices. Our choices shape our judgment, character, and personal growth.
+
+-   :material-star-four-points-outline:{ .lg .middle } **Divine Worth & Dignity**
+
+    ---
+
+    We each have divine worth and dignity.
+
+-   :material-heart-outline:{ .lg .middle } **Compassion & Integrity**
+
+    ---
+
+    Compassion and integrity are hallmarks of human trust and, for believers, manifest the way, truth, and life offered by discipleship in Jesus Christ.
+
+</div>
+
+When we truly understand who we are, we can approach AI and other new technologies with greater confidence, purpose, and wisdom.
+
+<iframe class="video-feature__frame" src="https://www.youtube.com/embed/videoseries?list=PLxqHUSaz3tD6pBocjMhauGfJH9tNtsO5g" title="Elder Gerrit W. Gong — Faith, Dignity, and Human Flourishing: Hearing God's Voice in an Age of Artificial Intelligence" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+[:material-youtube: Open full playlist on YouTube](https://youtube.com/playlist?list=PLxqHUSaz3tD6pBocjMhauGfJH9tNtsO5g&si=88Lb9iTBwkpoUcYN){ target="_blank" rel="noopener noreferrer" }
+</div>
 
 [^1]: Dieter F. Uchtdorf, “[What Is Truth?](https://speeches.byu.edu/talks/dieter-f-uchtdorf/what-is-truth){ target="_blank" rel="noopener noreferrer" }” (Brigham Young University devotional, Jan. 13, 2013), 3, speeches.byu.edu.
 [^2]: See *General Handbook: Serving in The Church of Jesus Christ of Latter-day Saints*, [38.8.41](https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng&id=title_number226-p2391#title_number226){ target="_blank" rel="noopener noreferrer" }, Gospel Library; see also Topics and Questions, “[Consult Reliable Sources](https://www.churchofjesuschrist.org/study/manual/gospel-topics/seeking-answers/05-consult-reliable-sources?lang=eng){ target="_blank" rel="noopener noreferrer" },” for information on finding reliable sources.

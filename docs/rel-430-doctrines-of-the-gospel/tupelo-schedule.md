@@ -1,16 +1,19 @@
 ---
 icon: lucide/calendar
+title: "Tupelo Schedule (Spring 2027)"
 ---
 
-# Tupelo Class Schedule — Doctrines of the Gospel (Religion 430)
+<div class="lesson-hero" markdown>
+<span class="lesson-hero__eyebrow">Tupelo · Spring 2027 (Draft)</span>
 
-*Course: [Doctrines of the Gospel (Religion 430)](index.md) · Spring 2027 (Draft)*
+# Doctrines of the Gospel (Religion 430)
 
-!!! info "Class Details"
-
-    - **Term:** Spring 2027
-    - **Day & Time:** Monday evenings, 6:30 PM
-    - **Meeting Place:** Rulewicz's Home
+<div class="meta-pills">
+  <span class="meta-pill">Monday evenings · 6:30 PM</span>
+  <span class="meta-pill meta-pill--gold">Rulewicz's Home</span>
+  <span class="meta-pill">Dec 7 – May 31</span>
+</div>
+</div>
 
 ## Weekly Schedule
 

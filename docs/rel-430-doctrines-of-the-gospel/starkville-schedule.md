@@ -1,16 +1,19 @@
 ---
 icon: lucide/calendar
+title: "Starkville Schedule (Spring 2027)"
 ---
 
-# Starkville Class Schedule — Doctrines of the Gospel (Religion 430)
+<div class="lesson-hero" markdown>
+<span class="lesson-hero__eyebrow">Starkville · Spring 2027</span>
 
-*Course: [Doctrines of the Gospel (Religion 430)](index.md) · Spring 2027*
+# Doctrines of the Gospel (Religion 430)
 
-!!! info "Class Details"
-
-    - **Term:** Spring 2027
-    - **Day & Time:** Tuesday evenings, 7:00 PM
-    - **Meeting Place:** MSU Campus
+<div class="meta-pills">
+  <span class="meta-pill">Tuesday evenings · 7:00 PM</span>
+  <span class="meta-pill meta-pill--gold">MSU Campus</span>
+  <span class="meta-pill">Jan 12 – May 4</span>
+</div>
+</div>
 
 ## Weekly Schedule
 
