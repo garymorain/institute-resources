@@ -46,33 +46,3 @@ Explore foundational doctrines of the restored gospel of Jesus Christ through th
     [:octicons-arrow-right-24: Open Lesson 1](lesson-01.md)
 
 </div>
-
-## Official Course Manuals
-
-<div class="grid cards" markdown>
-
--   :material-book-education-outline:{ .lg .middle } **Student Manual**
-
-    ---
-
-    Doctrinal outlines, scripture references, and prophetic statements for Religion 430.
-
-    [:octicons-link-external-16: Doctrines of the Gospel Student Manual](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual?lang=eng){ target="_blank" rel="noopener noreferrer" }
-
--   :material-compass-rose:{ .lg .middle } **Student Manual Introduction**
-
-    ---
-
-    Overview of how to use the student manual in personal and class study.
-
-    [:octicons-link-external-16: Read Introduction](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual/introduction?lang=eng){ target="_blank" rel="noopener noreferrer" }
-
--   :material-account-tie-outline:{ .lg .middle } **Teacher Manual (Rel 430 & 431)**
-
-    ---
-
-    Teaching resources, lesson outlines, and discussion helps.
-
-    [:octicons-link-external-16: Open Teacher Manual](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-teacher-manual-religion-430-431/introduction?lang=eng){ target="_blank" rel="noopener noreferrer" }
-
-</div>

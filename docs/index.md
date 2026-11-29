@@ -11,7 +11,7 @@ hide:
 
 # Gather, Learn, and Draw Closer to Jesus Christ
 
-Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesson guides, prophetic insights, scripture study resources, and schedules for our YSA classes across both communities.
+Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesson guides, prophetic insights, scripture study resources, and schedules for our YSA classes in both communities.
 
 <div class="institute-hero__actions" markdown>
 [Start Lesson 1: Divine Truth](rel-430-doctrines-of-the-gospel/lesson-01.md){ .md-button .md-button--primary }
@@ -63,22 +63,6 @@ Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesso
 
 <div class="grid cards" markdown>
 
--   :material-school:{ .lg .middle } **Institute of Religion**
-
-    ---
-
-    Program overview, class registration, and resources for young single adults.
-
-    [:octicons-link-external-16: Visit Institute](https://www.churchofjesuschrist.org/si/institute?lang=eng){ target="_blank" rel="noopener noreferrer" }
-
--   :material-bookshelf:{ .lg .middle } **Institute Course Materials**
-
-    ---
-
-    Official student readings, class preparation materials, and teacher manuals.
-
-    [:octicons-link-external-16: Browse Manuals](https://www.churchofjesuschrist.org/si/institute/manuals){ target="_blank" rel="noopener noreferrer" }
-
 -   :material-book-cross:{ .lg .middle } **Gospel Library: Scriptures**
 
     ---
@@ -94,5 +78,21 @@ Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesso
     Watch, listen to, and study messages from living prophets and apostles.
 
     [:octicons-link-external-16: Explore Talks](https://www.churchofjesuschrist.org/study/general-conference?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-school:{ .lg .middle } **Institute of Religion**
+
+    ---
+
+    Program overview, class registration, and resources for young single adults.
+
+    [:octicons-link-external-16: Visit Institute](https://www.churchofjesuschrist.org/si/institute?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-bookshelf:{ .lg .middle } **Institute Course Materials**
+
+    ---
+
+    Official student readings, class preparation materials, and teacher manuals.
+
+    [:octicons-link-external-16: Browse Manuals](https://www.churchofjesuschrist.org/si/institute/manuals){ target="_blank" rel="noopener noreferrer" }
 
 </div>
