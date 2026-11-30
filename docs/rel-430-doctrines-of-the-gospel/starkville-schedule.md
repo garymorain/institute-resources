@@ -21,7 +21,7 @@ title: "Starkville Schedule (Spring 2027)"
 | --- | --- |
 | **Jan 12** | *Opening Social Party* |
 | **Jan 19** | [Lesson 1 — Divine Truth](lesson-01.md) |
-| **Jan 26** | Lesson 2 — Revelation: Avenue to Truth |
+| **Jan 26** | [Lesson 2 — Revelation: Avenue to Truth](lesson-02.md) |
 | **Feb 2** | Lesson 3 — God the Eternal Father |
 | **Feb 9** | Lesson 4 — Jesus Christ, the Son of God |
 | **Feb 16** | Lesson 5 — The Holy Ghost |
@@ -41,9 +41,7 @@ title: "Starkville Schedule (Spring 2027)"
 
 !!! tip "Prepare Before Class"
 
-    Students are encouraged to study the class preparation material prior to class in the [Doctrines of the Gospel Student Manual](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual?lang=eng){ target="_blank" rel="noopener noreferrer" }.
-
-    *Note: When lessons are taught out of sequence, refer to the manual chapter number shown at the end of the lesson title.*
+    Students are encouraged to study the lesson page on this website for that week prior to class.
 
 ## Institute Credit & Graduation
 

@@ -20,7 +20,7 @@ title: "Tupelo Schedule (Spring 2027)"
 | Date | Lesson / Event |
 | --- | --- |
 | **Dec 7** | [Lesson 1 — Divine Truth](lesson-01.md) |
-| **Dec 14** | Lesson 2 — Revelation: Avenue to Truth |
+| **Dec 14** | [Lesson 2 — Revelation: Avenue to Truth](lesson-02.md) |
 | **Dec 21** | *Christmas Party* |
 | **Dec 28** | Lesson 3 — God the Eternal Father |
 | **Jan 4** | Lesson 4 — Jesus Christ, the Son of God |
@@ -50,9 +50,7 @@ title: "Tupelo Schedule (Spring 2027)"
 
 !!! tip "Prepare Before Class"
 
-    Students are encouraged to study the class preparation material prior to class in the [Doctrines of the Gospel Student Manual](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual?lang=eng){ target="_blank" rel="noopener noreferrer" }.
-
-    *Note: When lessons are taught out of sequence, refer to the manual chapter number shown at the end of the lesson title.*
+    Students are encouraged to study the lesson page on this website for that week prior to class.
 
 ## Institute Credit & Graduation
 

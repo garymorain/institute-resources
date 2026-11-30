@@ -45,4 +45,12 @@ Explore foundational doctrines of the restored gospel of Jesus Christ through th
 
     [:octicons-arrow-right-24: Open Lesson 1](lesson-01.md)
 
+-   :material-book-open-variant:{ .lg .middle } **Lesson 2: Revelation: Avenue to Truth**
+
+    ---
+
+    Receiving daily personal guidance through the still small voice, prophetic teachings on revelation, and Elder Bednar's *Patterns of Light* video series.
+
+    [:octicons-arrow-right-24: Open Lesson 2](lesson-02.md)
+
 </div>
