@@ -88,7 +88,7 @@ Select a teaching below to explore how modern prophets connect faith, study, sci
 
 ## Divine Truth & Artificial Intelligence
 
-*Elder Gerrit W. Gong*: "God knows you better and loves you more than you know or love yourself. ... That can never be said for an AI chatbot."
+**Elder Gerrit W. Gong**: "God knows you better and loves you more than you know or love yourself. ... That can never be said for an AI chatbot."
 
 ### Core Doctrinal Contrasts
 
