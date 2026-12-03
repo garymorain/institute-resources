@@ -29,7 +29,7 @@ Part of [Doctrines of the Gospel (Religion 430)](index.md) — daily, individual
 
     Questions and uncertainty are common parts of life. Whom you turn to for answers and reassurance is extremely important. Fortunately, God is there to help in your search for answers and understanding. You can trust in the promise that “if … you lack wisdom,” you can ask Him for help and “it shall be given [you]” ([James 1:5](https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=eng&id=p5#p5){ target="_blank" rel="noopener noreferrer" }).
 
-    [:octicons-link-external-16: Gospel Study Guide: Revelation](https://beta.churchofjesuschrist.org/study/manual/gospel-topics/revelation-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
+    [:octicons-link-external-16: Gospel Study Guide: Revelation](https://www.churchofjesuschrist.org/study/manual/gospel-topics/revelation-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
 
 </div>
 
@@ -38,7 +38,7 @@ Part of [Doctrines of the Gospel (Religion 430)](index.md) — daily, individual
 
 Revelation is the divine guidance and communication our loving Heavenly Father provides to His children. It is often experienced as quiet feelings or thoughts described as the “still small voice” of the Holy Ghost ([Doctrine and Covenants 85:6](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/85?lang=eng&id=p6#p6){ target="_blank" rel="noopener noreferrer" }). We increase our ability to receive and recognize personal revelation when we turn to God in prayer, study the holy scriptures, and seek to be obedient to God’s commandments. The Lord directs His Church through revelation that He gives to His authorized servants. Additionally, each of us can receive personal revelation to help us with specific needs, responsibilities, and questions.
 
-[:octicons-link-external-16: Read the full Gospel Study Guide: Revelation](https://beta.churchofjesuschrist.org/study/manual/gospel-topics/revelation-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
+[:octicons-link-external-16: Read the full Gospel Study Guide: Revelation](https://www.churchofjesuschrist.org/study/manual/gospel-topics/revelation-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
 </div>
 
 ## Prophetic Teachings on Revelation
