@@ -4,7 +4,7 @@ title: "Tupelo Schedule (Spring 2027)"
 ---
 
 <div class="lesson-hero" markdown>
-<span class="lesson-hero__eyebrow">Tupelo · Spring 2027 (Draft)</span>
+<span class="lesson-hero__eyebrow">Tupelo · Spring 2027</span>
 
 # Doctrines of the Gospel (Religion 430)
 
