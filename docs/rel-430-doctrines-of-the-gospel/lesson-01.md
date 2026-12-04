@@ -76,6 +76,17 @@ Select a teaching below to explore how modern prophets connect faith, study, sci
     **President Dallin H. Oaks** — “[Coming Closer to Jesus Christ](https://speeches.byu.edu/talks/dallin-h-oaks/coming-closer-to-jesus-christ/#:~:text=Elder%20Richard%20L,things.12){ target="_blank" rel="noopener noreferrer" },” BYU Devotional, February 10, 2026
     </p>
 
+=== "President Oaks · The Holy Ghost & Doubt"
+
+    <div class="prophetic-quote">
+    <p>“I feel to emphasize the warning President Russell M. Nelson issued us: that ‘in coming days, it will not be possible to survive spiritually without the guiding, directing, comforting, and constant influence of the Holy Ghost.’ One of the many reasons you will need the constant influence of the Holy Ghost is that you live in a season in which the adversary has become so effective at disguising truth that if you don’t have the Holy Ghost, you will be deceived. Many obstacles lie ahead. The distractions will be many. Even active members may sometimes have concerns about some historical, doctrinal, or social issues connected with the Church.</p>
+    <p>“I want to help all our members overcome present or future doubts. Whatever those doubts, the way to overcome them is to get closer to our Savior Jesus Christ. Again and again, He has taught us that He is the way.”</p>
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **President Dallin H. Oaks** — “[Coming Closer to Jesus Christ](https://speeches.byu.edu/talks/dallin-h-oaks/coming-closer-to-jesus-christ/#byu:~:text=I%20feel%20to,is%20the%C2%A0way.){ target="_blank" rel="noopener noreferrer" },” BYU Devotional, February 10, 2026
+    </p>
+
 === "Elder Andersen · Established Doctrine"
 
     <div class="prophetic-quote">
@@ -170,6 +181,16 @@ From Elder Gong’s June 2026 workshop on discerning truth in the age of AI:[^3]
 
     — **Elder Gerrit W. Gong**, *Faith, Dignity, and Human Flourishing: Hearing God’s Voice in an Age of Artificial Intelligence* (June 2026)[^3]
 
+## Things as They Really Are 2.0
+
+<div class="editorial-callout" markdown>
+<div class="editorial-callout__label">Elder David A. Bednar · Worldwide Devotional for Young Adults (November 2024)</div>
+
+In his November 3, 2024 worldwide devotional for young adults, Elder David A. Bednar of the Quorum of the Twelve Apostles revisits his 2009 counsel on digital technology to address artificial intelligence and modern media—inviting disciples to use technology righteously as agents who act rather than objects acted upon, and to evaluate whether their use invites the companionship of the Holy Ghost and enlarges their capacity to live, love, and serve.
+
+[:octicons-link-external-16: Read or watch “Things as They Really Are 2.0”](https://www.churchofjesuschrist.org/study/broadcasts/worldwide-devotional-for-young-adults/2024/11/13bednar?lang=eng){ target="_blank" rel="noopener noreferrer" }
+</div>
+
 ## Video Series
 
 <div class="video-feature" markdown>
@@ -230,6 +251,14 @@ When we truly understand who we are, we can approach AI and other new technologi
 
     [D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" } (truth defined) · [D&C 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" } (intelligence is light and truth) · [D&C 9:8](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=eng&id=p8#p8){ target="_blank" rel="noopener noreferrer" } (studying it out in your mind)
 
+-   :material-account-voice:{ .lg .middle } **President Dallin H. Oaks · Coming Closer to Jesus Christ**
+
+    ---
+
+    Overcoming doubts through the constant influence of the Holy Ghost, keeping faith and science in balanced perspective, and drawing closer to the Savior (BYU Devotional, February 10, 2026).
+
+    [:octicons-link-external-16: Read or watch “Coming Closer to Jesus Christ”](https://speeches.byu.edu/talks/dallin-h-oaks/coming-closer-to-jesus-christ/){ target="_blank" rel="noopener noreferrer" }
+
 -   :material-account-voice:{ .lg .middle } **Elder Gerrit W. Gong · 2026 Addresses**
 
     ---
@@ -243,6 +272,22 @@ When we truly understand who we are, we can approach AI and other new technologi
     Learning to assess the quality of our sources of information involves both spiritual and intellectual work. Here are some tips for evaluating information.
 
     [:octicons-link-external-16: Consult Reliable Sources](https://www.churchofjesuschrist.org/study/manual/gospel-topics/seeking-answers/05-consult-reliable-sources?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-newspaper-variant-outline:{ .lg .middle } **Recognizing Truth in a World of Misinformation**
+
+    ---
+
+    Practical and spiritual habits for discerning truth, verifying sources, and navigating rumors and misinformation (*Liahona* · *YA Weekly*, September 2026).
+
+    [:octicons-link-external-16: Read the *Liahona* Article](https://www.churchofjesuschrist.org/study/liahona/2026/09/young-adults/15-recognizing-truth-in-a-world-of-misinformation?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-scale-balance:{ .lg .middle } **Principles for Church Use of Artificial Intelligence**
+
+    ---
+
+    The Church’s guiding principles for using artificial intelligence responsibly—affirming spiritual connection, transparency, privacy, and accountability while recognizing AI cannot replace revelation.
+
+    [:octicons-link-external-16: Principles for Church Use of Artificial Intelligence](https://www.churchofjesuschrist.org/learn/artificial-intelligence?lang=eng){ target="_blank" rel="noopener noreferrer" }
 
 </div>
 
