@@ -249,7 +249,7 @@ When we truly understand who we are, we can approach AI and other new technologi
 
     ---
 
-    [D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" } (truth defined) · [D&C 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" } (intelligence is light and truth) · [D&C 9:8](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=eng&id=p8#p8){ target="_blank" rel="noopener noreferrer" } (studying it out in your mind)
+    [Jacob 4:13](https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p13#p13){ target="_blank" rel="noopener noreferrer" } (truth is things as they really are) · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } (truth is given line upon line) · [D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" } (truth defined) · [D&C 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" } (intelligence is light and truth) · [D&C 9:8](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=eng&id=p8#p8){ target="_blank" rel="noopener noreferrer" } (studying it out in your mind)
 
 -   :material-account-voice:{ .lg .middle } **President Dallin H. Oaks · Coming Closer to Jesus Christ**
 
