@@ -281,6 +281,14 @@ When we truly understand who we are, we can approach AI and other new technologi
 
     [:octicons-link-external-16: Read the *Liahona* Article](https://www.churchofjesuschrist.org/study/liahona/2026/09/young-adults/15-recognizing-truth-in-a-world-of-misinformation?lang=eng){ target="_blank" rel="noopener noreferrer" }
 
+-   :material-star-four-points-outline:{ .lg .middle } **25 Truths about the Savior**
+
+    ---
+
+    Twenty-five plain and precious truths about Jesus Christ restored and clarified through latter-day scripture and prophets (*Ensign*, March 2008).
+
+    [:octicons-link-external-16: Read “Plain and Precious Truths”](https://www.churchofjesuschrist.org/study/ensign/2008/03/plain-and-precious-truths?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
 -   :material-scale-balance:{ .lg .middle } **Principles for Church Use of Artificial Intelligence**
 
     ---
