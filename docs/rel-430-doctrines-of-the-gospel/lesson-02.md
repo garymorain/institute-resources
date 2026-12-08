@@ -8,7 +8,9 @@ title: "Lesson 2: Revelation: Avenue to Truth"
 
 # Revelation: Avenue to Truth
 
-Part of [Doctrines of the Gospel (Religion 430)](index.md) — daily, individual guidance from a loving Heavenly Father and learning to recognize the voice of the Spirit.
+[:octicons-link-external-16: Guide to the Scriptures: Revelation](https://www.churchofjesuschrist.org/study/scriptures/gs/revelation?lang=eng){ target="_blank" rel="noopener noreferrer" } &nbsp;·&nbsp; 
+
+[:octicons-link-external-16: Gospel Study Guide: Revelation](https://www.churchofjesuschrist.org/study/manual/gospel-topics/revelation-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
 </div>
 
 ## Do you wonder about...?
@@ -67,6 +69,17 @@ Select a teaching below to explore how modern prophets describe preparing for, r
 
     <p class="prophetic-attribution" markdown>
     **President Russell M. Nelson** — “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" },” April 2018 general conference
+    </p>
+
+=== "President Nelson · God Wants to Speak to You"
+
+    <div class="prophetic-quote">
+    <p>“Does God really want to speak to you? Yes! ‘As well might man stretch forth his puny arm to stop the Missouri river in its decreed course … as to hinder the Almighty from pouring down knowledge from heaven upon the heads of the Latter-day Saints.’</p>
+    <p>“You don’t have to wonder about what is true. You do not have to wonder whom you can safely trust. Through personal revelation, you can receive your own witness that the Book of Mormon is the word of God, that Joseph Smith is a prophet, and that this is the Lord’s Church. Regardless of what others may say or do, no one can ever take away a witness borne to your heart and mind about what is true.”[^1]</p>
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **President Russell M. Nelson** — “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng#:~:text=Does%20God%20really%20want%20to,mind%20about%20what%20is%20true.){ target="_blank" rel="noopener noreferrer" },” April 2018 general conference
     </p>
 
 === "Elder Bednar · Line upon Line"
