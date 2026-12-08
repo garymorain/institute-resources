@@ -11,6 +11,20 @@ title: "Lesson 2: Revelation: Avenue to Truth"
 Part of [Doctrines of the Gospel (Religion 430)](index.md) — daily, individual guidance from a loving Heavenly Father and learning to recognize the voice of the Spirit.
 </div>
 
+## Do you wonder about...?
+
+<div class="editorial-callout" markdown>
+<div class="editorial-callout__label">Questions to Ponder</div>
+
+- Can I receive revelation?
+- What can I receive revelation about?
+- How do I know if I have a testimony?
+- How do I know if my thoughts are revelation?
+- How do I prepare myself to qualify for and receive revelation?
+- What does it mean that God reveals things “line upon line”?
+
+</div>
+
 ## What Is Revelation?
 
 <div class="grid cards" markdown>
