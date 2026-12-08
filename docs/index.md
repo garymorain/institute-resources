@@ -14,8 +14,7 @@ hide:
 Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesson guides, prophetic insights, scripture study resources, and schedules for our YSA classes in both communities.
 
 <div class="institute-hero__actions" markdown>
-[Start Lesson 1: Divine Truth](rel-430-doctrines-of-the-gospel/lesson-01.md){ .md-button .md-button--primary }
-[Explore Religion 430](rel-430-doctrines-of-the-gospel/index.md){ .md-button }
+[Explore Religion 430](rel-430-doctrines-of-the-gospel/index.md){ .md-button .md-button--primary }
 </div>
 </div>
 
@@ -55,7 +54,7 @@ Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesso
 
     Explore the foundational doctrines of the restored gospel of Jesus Christ through scripture study, living prophets, and thoughtful YSA discussion.
 
-    [:octicons-arrow-right-24: Course Overview](rel-430-doctrines-of-the-gospel/index.md) &nbsp;·&nbsp; [:octicons-arrow-right-24: Lesson 1: Divine Truth](rel-430-doctrines-of-the-gospel/lesson-01.md)
+    [:octicons-arrow-right-24: Course Overview](rel-430-doctrines-of-the-gospel/index.md)
 
 </div>
 
