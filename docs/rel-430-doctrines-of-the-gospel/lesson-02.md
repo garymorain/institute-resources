@@ -57,6 +57,52 @@ Revelation is the divine guidance and communication our loving Heavenly Father p
 [:octicons-link-external-16: Read the full Gospel Study Guide: Revelation](https://www.churchofjesuschrist.org/study/manual/gospel-topics/revelation-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
 </div>
 
+## Scriptural Teachings on Revelation
+
+Select a passage below to explore how the scriptures promise and describe personal revelation.
+
+=== "James 1:5 · Ask of God"
+
+    <div class="prophetic-quote">
+    “If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.”
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[James 1:5](https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=eng&id=p5#p5){ target="_blank" rel="noopener noreferrer" }** — New Testament
+    </p>
+
+=== "2 Nephi 32:5 · All Things What Ye Should Do"
+
+    <div class="prophetic-quote">
+    “For behold, again I say unto you that if ye will enter in by the way, and receive the Holy Ghost, it will show unto you all things what ye should do.”
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[2 Nephi 32:5](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/32?lang=eng&id=p5#p5){ target="_blank" rel="noopener noreferrer" }** — Book of Mormon
+    </p>
+
+=== "D&C 6:22–23 · Peace to Your Mind"
+
+    <div class="prophetic-quote">
+    <p>“Verily, verily, I say unto you, if you desire a further witness, cast your mind upon the night that you cried unto me in your heart, that you might know concerning the truth of these things.</p>
+    <p>“Did I not speak peace to your mind concerning the matter? What greater witness can you have than from God?”</p>
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[Doctrine and Covenants 6:22–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p22-p23#p22){ target="_blank" rel="noopener noreferrer" }** — Doctrine and Covenants
+    </p>
+
+=== "D&C 8:2–3 · Mind and Heart"
+
+    <div class="prophetic-quote">
+    <p>“Yea, behold, I will tell you in your mind and in your heart, by the Holy Ghost, which shall come upon you and which shall dwell in your heart.</p>
+    <p>“Now, behold, this is the spirit of revelation; behold, this is the spirit by which Moses brought the children of Israel through the Red Sea on dry ground.”</p>
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[Doctrine and Covenants 8:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2){ target="_blank" rel="noopener noreferrer" }** — Doctrine and Covenants
+    </p>
+
 ## Prophetic Teachings on Revelation
 
 Select a teaching below to explore how modern prophets describe preparing for, recognizing, and acting on revelation.
