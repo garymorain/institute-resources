@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block scripts %}
+  {{ super() }}
+  <script data-goatcounter="https://garymorain.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    if (typeof document$ !== "undefined") {
+      var initialLoad = true;
+      document$.subscribe(function () {
+        if (initialLoad) {
+          initialLoad = false;
+          return;
+        }
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({
+            path: location.pathname + location.search,
+          });
+        }
+      });
+    }
+  </script>
+{% endblock %}

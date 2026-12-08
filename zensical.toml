@@ -20,7 +20,7 @@ extra_css = ["stylesheets/extra.css"]
 
 [project.theme]
 # variant = "classic"
-# custom_dir = "overrides"
+custom_dir = "overrides"
 # favicon = "images/favicon.png"
 language = "en"
 features = [
