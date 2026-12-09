@@ -71,6 +71,26 @@ Select a passage below to explore how the scriptures promise and describe person
     **[James 1:5](https://www.churchofjesuschrist.org/study/scriptures/nt/james/1?lang=eng&id=p5#p5){ target="_blank" rel="noopener noreferrer" }** — New Testament
     </p>
 
+=== "1 Nephi 10:19 · Diligently Seek"
+
+    <div class="prophetic-quote">
+    “For he that diligently seeketh shall find; and the mysteries of God shall be unfolded unto them, by the power of the Holy Ghost, as well in these times as in times of old, and as well in times of old as in times to come; wherefore, the course of the Lord is one eternal round.”
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[1 Nephi 10:19](https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10?lang=eng&id=p19#p19){ target="_blank" rel="noopener noreferrer" }** — Book of Mormon
+    </p>
+
+=== "2 Nephi 28:30 · Line upon Line"
+
+    <div class="prophetic-quote">
+    “For behold, thus saith the Lord God: I will give unto the children of men line upon line, precept upon precept, here a little and there a little; and blessed are those who hearken unto my precepts, and lend an ear unto my counsel, for they shall learn wisdom; for unto him that receiveth I will give more; and from them that shall say, We have enough, from them shall be taken away even that which they have.”
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" }** — Book of Mormon
+    </p>
+
 === "2 Nephi 32:5 · All Things What Ye Should Do"
 
     <div class="prophetic-quote">
@@ -81,7 +101,17 @@ Select a passage below to explore how the scriptures promise and describe person
     **[2 Nephi 32:5](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/32?lang=eng&id=p5#p5){ target="_blank" rel="noopener noreferrer" }** — Book of Mormon
     </p>
 
-=== "D&C 6:22–23 · Peace to Your Mind"
+=== "Jacob 4:8 · Despise Not Revelations"
+
+    <div class="prophetic-quote">
+    “Behold, great and marvelous are the works of the Lord. How unsearchable are the depths of the mysteries of him; and it is impossible that man should find out all his ways. And no man knoweth of his ways save it be revealed unto him; wherefore, brethren, despise not the revelations of God.”
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[Jacob 4:8](https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p8#p8){ target="_blank" rel="noopener noreferrer" }** — Book of Mormon
+    </p>
+
+=== "Doctrine and Covenants 6:22–23 · Peace to Your Mind"
 
     <div class="prophetic-quote">
     <p>“Verily, verily, I say unto you, if you desire a further witness, cast your mind upon the night that you cried unto me in your heart, that you might know concerning the truth of these things.</p>
@@ -92,7 +122,7 @@ Select a passage below to explore how the scriptures promise and describe person
     **[Doctrine and Covenants 6:22–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p22-p23#p22){ target="_blank" rel="noopener noreferrer" }** — Doctrine and Covenants
     </p>
 
-=== "D&C 8:2–3 · Mind and Heart"
+=== "Doctrine and Covenants 8:2–3 · Mind and Heart"
 
     <div class="prophetic-quote">
     <p>“Yea, behold, I will tell you in your mind and in your heart, by the Holy Ghost, which shall come upon you and which shall dwell in your heart.</p>
@@ -103,14 +133,37 @@ Select a passage below to explore how the scriptures promise and describe person
     **[Doctrine and Covenants 8:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2){ target="_blank" rel="noopener noreferrer" }** — Doctrine and Covenants
     </p>
 
+=== "Articles of Faith 1:7, 9 · Continuing Revelation"
+
+    <div class="prophetic-quote">
+    <p>“We believe in the gift of tongues, prophecy, revelation, visions, healing, interpretation of tongues, and so forth.”</p>
+    <p>“We believe all that God has revealed, all that He does now reveal, and we believe that He will yet reveal many great and important things pertaining to the Kingdom of God.”</p>
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **[Articles of Faith 1:7, 9](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng&id=p7,p9#p7){ target="_blank" rel="noopener noreferrer" }** — Pearl of Great Price
+    </p>
+
 ## Prophetic Teachings on Revelation
 
-Select a teaching below to explore how modern prophets describe preparing for, recognizing, and acting on revelation.
+**President Dallin H. Oaks:** When we have sought divine assistance in our efforts, what should we do? How do we proceed? We begin by beginning. We should not wait for a further invitation from heaven. *Revelation comes most often when we are on the move*. 
+
+**President Russell M. Nelson:** Good inspiration is based upon good information.
+
+=== "President Oaks · Study, Ponder & Act"
+
+    <div class="prophetic-quote">
+    “As the messages from this conference are published, we invite all to study and ponder them prayerfully and to act in faith on the principles they explain. The Lord has promised, ‘Unto him that receiveth I will give more.’ As we treasure up and act upon the teachings of this conference, the Lord will continue to teach and inspire us with personal revelation and guidance.”[^1]
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **President Dallin H. Oaks** — “[Closing Remarks](https://www.churchofjesuschrist.org/study/general-conference/2026/04/59oaks?lang=eng#:~:text=As%20the%20messages,revelation%20and%20guidance.){ target="_blank" rel="noopener noreferrer" },” April 2026 general conference
+    </p>
 
 === "President Nelson · Opening the Heavens"
 
     <div class="prophetic-quote">
-    “Find a quiet place where you can regularly go. Humble yourself before God. Pour out your heart to your Heavenly Father. Turn to Him for answers and for comfort. Pray in the name of Jesus Christ about your concerns, your fears, your weaknesses—yes, the very longings of your heart. And then listen! Write the thoughts that come to your mind. Record your feelings and follow through with actions that you are prompted to take. … Nothing opens the heavens quite like the combination of increased purity, exact obedience, earnest seeking, daily feasting on the words of Christ in the Book of Mormon, and regular time committed to temple and family history work.”[^1]
+    “Find a quiet place where you can regularly go. Humble yourself before God. Pour out your heart to your Heavenly Father. Turn to Him for answers and for comfort. Pray in the name of Jesus Christ about your concerns, your fears, your weaknesses—yes, the very longings of your heart. And then listen! Write the thoughts that come to your mind. Record your feelings and follow through with actions that you are prompted to take. … Nothing opens the heavens quite like the combination of increased purity, exact obedience, earnest seeking, daily feasting on the words of Christ in the Book of Mormon, and regular time committed to temple and family history work.”[^2]
     </div>
 
     <p class="prophetic-attribution" markdown>
@@ -121,7 +174,7 @@ Select a teaching below to explore how modern prophets describe preparing for, r
 
     <div class="prophetic-quote">
     <p>“Does God really want to speak to you? Yes! ‘As well might man stretch forth his puny arm to stop the Missouri river in its decreed course … as to hinder the Almighty from pouring down knowledge from heaven upon the heads of the Latter-day Saints.’</p>
-    <p>“You don’t have to wonder about what is true. You do not have to wonder whom you can safely trust. Through personal revelation, you can receive your own witness that the Book of Mormon is the word of God, that Joseph Smith is a prophet, and that this is the Lord’s Church. Regardless of what others may say or do, no one can ever take away a witness borne to your heart and mind about what is true.”[^1]</p>
+    <p>“You don’t have to wonder about what is true. You do not have to wonder whom you can safely trust. Through personal revelation, you can receive your own witness that the Book of Mormon is the word of God, that Joseph Smith is a prophet, and that this is the Lord’s Church. Regardless of what others may say or do, no one can ever take away a witness borne to your heart and mind about what is true.”[^2]</p>
     </div>
 
     <p class="prophetic-attribution" markdown>
@@ -131,7 +184,7 @@ Select a teaching below to explore how modern prophets describe preparing for, r
 === "Elder Bednar · Line upon Line"
 
     <div class="prophetic-quote">
-    “We as members of the Church tend to emphasize marvelous and dramatic spiritual manifestations so much that we may fail to appreciate and may even overlook the customary pattern by which the Holy Ghost accomplishes His work. The very ‘simpleness of the way’ (<a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng&amp;id=p41#p41" target="_blank" rel="noopener noreferrer">1 Nephi 17:41</a>) of receiving small and incremental spiritual impressions that over time and in totality constitute a desired answer or the direction we need may cause us to look ‘beyond the mark’ (<a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&amp;id=p14#p14" target="_blank" rel="noopener noreferrer">Jacob 4:14</a>).”[^2]
+    “We as members of the Church tend to emphasize marvelous and dramatic spiritual manifestations so much that we may fail to appreciate and may even overlook the customary pattern by which the Holy Ghost accomplishes His work. The very ‘simpleness of the way’ (<a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=eng&amp;id=p41#p41" target="_blank" rel="noopener noreferrer">1 Nephi 17:41</a>) of receiving small and incremental spiritual impressions that over time and in totality constitute a desired answer or the direction we need may cause us to look ‘beyond the mark’ (<a href="https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&amp;id=p14#p14" target="_blank" rel="noopener noreferrer">Jacob 4:14</a>).”[^3]
     </div>
 
     <p class="prophetic-attribution" markdown>
@@ -141,7 +194,7 @@ Select a teaching below to explore how modern prophets describe preparing for, r
 === "Elder Renlund · Personal & Prophetic Revelation"
 
     <div class="prophetic-quote">
-    “Only the prophet receives revelation for the Church. It would be ‘contrary to the economy of God’ for others to receive such revelation. … Personal revelation rightly belongs to individuals. You can receive revelation, for example, about where to live, what career path to follow, or whom to marry. Church leaders may teach doctrine and share inspired counsel, but the responsibility for these decisions rests with you. That is your revelation to receive.”[^3]
+    “Only the prophet receives revelation for the Church. It would be ‘contrary to the economy of God’ for others to receive such revelation. … Personal revelation rightly belongs to individuals. You can receive revelation, for example, about where to live, what career path to follow, or whom to marry. Church leaders may teach doctrine and share inspired counsel, but the responsibility for these decisions rests with you. That is your revelation to receive.”[^4]
     </div>
 
     <p class="prophetic-attribution" markdown>
@@ -202,16 +255,73 @@ In this three-part video series from the *Gospel Study Guide*, Elder David A. Be
 
     ---
 
-    [1 Kings 19:11–13](https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng&id=p11-p13#p11){ target="_blank" rel="noopener noreferrer" } · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } · [D&C 6:14–16, 22–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p14-p16,p22-p23#p14){ target="_blank" rel="noopener noreferrer" } · [D&C 8:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2){ target="_blank" rel="noopener noreferrer" } · [D&C 88:63](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p63#p63){ target="_blank" rel="noopener noreferrer" }
+    [1 Kings 19:11–13](https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng&id=p11-p13#p11){ target="_blank" rel="noopener noreferrer" } · [1 Corinthians 2:9–14](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2?lang=eng&id=p9-p14#p9){ target="_blank" rel="noopener noreferrer" } · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 6:14–16, 22–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p14-p16,p22-p23#p14){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 8:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 88:63](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p63#p63){ target="_blank" rel="noopener noreferrer" }
 
 -   :material-account-voice:{ .lg .middle } **Prophetic Revelation**
 
     ---
 
-    [Amos 3:7](https://www.churchofjesuschrist.org/study/scriptures/ot/amos/3?lang=eng&id=p7#p7){ target="_blank" rel="noopener noreferrer" } · [Matthew 16:13–18](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=eng&id=p13-p18#p13){ target="_blank" rel="noopener noreferrer" } · [D&C 1:37–38](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=eng&id=p37-p38#p37){ target="_blank" rel="noopener noreferrer" } · [D&C 107:91–92](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=eng&id=p91-p92#p91){ target="_blank" rel="noopener noreferrer" } · [Articles of Faith 1:9](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng&id=p9#p9){ target="_blank" rel="noopener noreferrer" }
+    [Amos 3:7](https://www.churchofjesuschrist.org/study/scriptures/ot/amos/3?lang=eng&id=p7#p7){ target="_blank" rel="noopener noreferrer" } · [Matthew 16:13–18](https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=eng&id=p13-p18#p13){ target="_blank" rel="noopener noreferrer" } · [Mosiah 8:17](https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/8?lang=eng&id=p17#p17){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 1:37–38](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=eng&id=p37-p38#p37){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 107:91–92](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=eng&id=p91-p92#p91){ target="_blank" rel="noopener noreferrer" } · [Articles of Faith 1:9](https://www.churchofjesuschrist.org/study/scriptures/pgp/a-of-f/1?lang=eng&id=p9#p9){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-book-check-outline:{ .lg .middle } **We must act on what we have already received**
+
+    ---
+
+    [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } · [Alma 12:10](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/12?lang=eng&id=p10#p10){ target="_blank" rel="noopener noreferrer" } · [3 Nephi 26:6–12](https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/26?lang=eng&id=p6-p12#p6){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 50:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/50?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 98:12](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/98?lang=eng&id=p12#p12){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-microphone-variant:{ .lg .middle } **President Russell M. Nelson · Revelation for the Church, Revelation for Our Lives**
+
+    ---
+
+    In coming days, it will not be possible to survive spiritually without the guiding, directing, comforting, and constant influence of the Holy Ghost. (April 2018 general conference).
+
+    [:octicons-link-external-16: Read or watch “Revelation for the Church, Revelation for Our Lives”](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-newspaper-variant-outline:{ .lg .middle } **President Henry B. Eyring · The First Vision: A Pattern for Personal Revelation**
+
+    ---
+
+    The Prophet Joseph Smith taught from his experience in the Sacred Grove how we can receive personal revelation as a part of our daily lives (*Liahona*, February 2020).
+
+    [:octicons-link-external-16: Read “The First Vision: A Pattern for Personal Revelation”](https://www.churchofjesuschrist.org/study/liahona/2020/02/the-first-vision-a-pattern-for-personal-revelation?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-microphone-variant:{ .lg .middle } **Elder Dale G. Renlund · A Framework for Personal Revelation**
+
+    ---
+
+    We need to understand the framework within which the Holy Ghost functions. When we operate within the framework, the Holy Ghost can unleash astonishing insight (October 2022 general conference).
+
+    [:octicons-link-external-16: Read or watch “A Framework for Personal Revelation”](https://www.churchofjesuschrist.org/study/general-conference/2022/10/14renlund?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-star-four-points-outline:{ .lg .middle } **Mysteries of God**
+
+    ---
+
+    Mysteries of God are spiritual truths known only by revelation. God reveals His mysteries to those who are obedient to the gospel. Some of God’s mysteries are yet to be revealed.
+
+    [:octicons-link-external-16: Guide to the Scriptures: Mysteries of God](https://www.churchofjesuschrist.org/study/scriptures/gs/mysteries-of-god?lang=eng&id=title1,p1#title1:~:text=Mysteries%20of%20God%20are%20spiritual%20truths%20known%20only%20by%20revelation.%20God%20reveals%20His%20mysteries%20to%20those%20who%20are%20obedient%20to%20the%20gospel.%20Some%20of%20God%E2%80%99s%20mysteries%20are%20yet%20to%20be%20revealed.){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-eye-outline:{ .lg .middle } **Seer**
+
+    ---
+
+    A person authorized of God to see with spiritual eyes things that God has hidden from the world. He is a revelator and a prophet. In the Book of Mormon, Ammon taught that only a seer could use special interpreters, or a Urim and Thummim. A seer knows the past, present, and future. Anciently, a prophet was often called a seer.
+
+    Joseph Smith is the great seer of the latter days. In addition, the First Presidency and the Council of the Twelve are sustained as prophets, seers, and revelators.
+
+    [:octicons-link-external-16: Guide to the Scriptures: Seer](https://www.churchofjesuschrist.org/study/scriptures/gs/seer?lang=eng&id=title1,title2,p1-p2#title1:~:text=A%20person%20authorized,seers%2C%20and%20revelators.){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-account-star-outline:{ .lg .middle } **Prophet**
+
+    ---
+
+    A person who has been called by and speaks for God. As a messenger of God, a prophet receives commandments, prophecies, and revelations from God. His responsibility is to make known God’s will and true character to mankind and to show the meaning of His dealings with them. A prophet denounces sin and foretells its consequences. He is a preacher of righteousness. On occasion, prophets may be inspired to foretell the future for the benefit of mankind. His primary responsibility, however, is to bear witness of Christ. The President of The Church of Jesus Christ of Latter-day Saints is God’s prophet on earth today. Members of the First Presidency and the Twelve Apostles are sustained as prophets, seers, and revelators.
+
+    [:octicons-link-external-16: Guide to the Scriptures: Prophet](https://www.churchofjesuschrist.org/study/scriptures/gs/prophet?lang=eng&id=title1,title2,p1#title1:~:text=A%20person%20who,seers%2C%20and%20revelators.){ target="_blank" rel="noopener noreferrer" }
 
 </div>
 
-[^1]: Russell M. Nelson, “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2018, 95.
-[^2]: David A. Bednar, “[The Spirit of Revelation](https://www.churchofjesuschrist.org/study/general-conference/2011/04/the-spirit-of-revelation?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2011, 88–89.
-[^3]: Dale G. Renlund, “[A Framework for Personal Revelation](https://www.churchofjesuschrist.org/study/general-conference/2022/10/14renlund?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Liahona*, Nov. 2022, 17.
+[^1]: Dallin H. Oaks, “[Closing Remarks](https://www.churchofjesuschrist.org/study/general-conference/2026/04/59oaks?lang=eng){ target="_blank" rel="noopener noreferrer" },” April 2026 general conference.
+[^2]: Russell M. Nelson, “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2018, 95.
+[^3]: David A. Bednar, “[The Spirit of Revelation](https://www.churchofjesuschrist.org/study/general-conference/2011/04/the-spirit-of-revelation?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2011, 88–89.
+[^4]: Dale G. Renlund, “[A Framework for Personal Revelation](https://www.churchofjesuschrist.org/study/general-conference/2022/10/14renlund?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Liahona*, Nov. 2022, 17.
