@@ -201,6 +201,16 @@ Select a passage below to explore how the scriptures promise and describe person
     **Elder Dale G. Renlund** — “[A Framework for Personal Revelation](https://www.churchofjesuschrist.org/study/general-conference/2022/10/14renlund?lang=eng){ target="_blank" rel="noopener noreferrer" },” October 2022 general conference
     </p>
 
+=== "Elder Maxwell · Secrets of the Universe"
+
+    <div class="prophetic-quote">
+    “Astonishingly, to those who have eyes to see and ears to hear, it is clear that the Father and the Son are giving away the secrets of the universe!”[^5]
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **Elder Neal A. Maxwell** — “[Meek and Lowly](https://speeches.byu.edu/talks/neal-a-maxwell/meek-lowly/#:~:text=Astonishingly%2C%20to%20those%20who%20have%20eyes%20to%20see%20and%20ears%20to%20hear%2C%20it%20is%20clear%20that%20the%20Father%20and%20the%20Son%20are%20giving%20away%20the%20secrets%20of%20the%20universe!){ target="_blank" rel="noopener noreferrer" },” BYU Devotional, October 21, 1986
+    </p>
+
 ## Video Series & Study Helps
 
 <div class="video-feature" markdown>
@@ -325,3 +335,4 @@ In this three-part video series from the *Gospel Study Guide*, Elder David A. Be
 [^2]: Russell M. Nelson, “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2018, 95.
 [^3]: David A. Bednar, “[The Spirit of Revelation](https://www.churchofjesuschrist.org/study/general-conference/2011/04/the-spirit-of-revelation?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2011, 88–89.
 [^4]: Dale G. Renlund, “[A Framework for Personal Revelation](https://www.churchofjesuschrist.org/study/general-conference/2022/10/14renlund?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Liahona*, Nov. 2022, 17.
+[^5]: Neal A. Maxwell, “[Meek and Lowly](https://speeches.byu.edu/talks/neal-a-maxwell/meek-lowly/){ target="_blank" rel="noopener noreferrer" }” (Brigham Young University devotional, Oct. 21, 1986), speeches.byu.edu.
