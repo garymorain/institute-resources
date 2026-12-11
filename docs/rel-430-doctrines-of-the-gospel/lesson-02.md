@@ -181,6 +181,17 @@ Select a passage below to explore how the scriptures promise and describe person
     **President Russell M. Nelson** — “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng#:~:text=Does%20God%20really%20want%20to,mind%20about%20what%20is%20true.){ target="_blank" rel="noopener noreferrer" },” April 2018 general conference
     </p>
 
+=== "President Nelson · Rooms of Revelation"
+
+    <div class="prophetic-quote">
+    <p>“When we convene as a Council of the First Presidency and Quorum of the Twelve, our meeting rooms become rooms of revelation. The Spirit is palpably present. As we wrestle with complex matters, a thrilling process unfolds as each Apostle freely expresses his thoughts and point of view. Though we may differ in our initial perspectives, the love we feel for each other is constant. Our unity helps us to discern the Lord’s will for His Church.</p>
+    <p>“In our meetings, the majority never rules! We listen prayerfully to one another and talk with each other until we are united. Then when we have reached complete accord, the unifying influence of the Holy Ghost is spine-tingling! We experience what the Prophet Joseph Smith knew when he taught, ‘By union of feeling we obtain power with God.’ No member of the First Presidency or Quorum of the Twelve would ever leave decisions for the Lord’s Church to his own best judgment!”[^2]</p>
+    </div>
+
+    <p class="prophetic-attribution" markdown>
+    **President Russell M. Nelson** — “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng#:~:text=When%20we%20convene,own%20best%20judgment!){ target="_blank" rel="noopener noreferrer" },” April 2018 general conference
+    </p>
+
 === "Elder Bednar · Line upon Line"
 
     <div class="prophetic-quote">
@@ -265,7 +276,7 @@ In this three-part video series from the *Gospel Study Guide*, Elder David A. Be
 
     ---
 
-    [1 Kings 19:11–13](https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng&id=p11-p13#p11){ target="_blank" rel="noopener noreferrer" } · [1 Corinthians 2:9–14](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2?lang=eng&id=p9-p14#p9){ target="_blank" rel="noopener noreferrer" } · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 6:14–16, 22–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p14-p16,p22-p23#p14){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 8:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 88:63](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p63#p63){ target="_blank" rel="noopener noreferrer" }
+    [1 Kings 19:11–13](https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=eng&id=p11-p13#p11){ target="_blank" rel="noopener noreferrer" } · [1 Corinthians 2:9–14](https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/2?lang=eng&id=p9-p14#p9){ target="_blank" rel="noopener noreferrer" } · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } · [Alma 5:43–48](https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/5?lang=eng&id=p43-p48#p43){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 6:14–16, 22–23](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=eng&id=p14-p16,p22-p23#p14){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 8:2–3](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=eng&id=p2-p3#p2){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 76:5–10](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=eng&id=p5-p10#p5){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 84:44–47](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=eng&id=p44-p47#p44){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 88:63](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=eng&id=p63#p63){ target="_blank" rel="noopener noreferrer" } · [Doctrine and Covenants 121:26–33](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=eng&id=p26-p33#p26){ target="_blank" rel="noopener noreferrer" }
 
 -   :material-account-voice:{ .lg .middle } **Prophetic Revelation**
 
@@ -332,7 +343,7 @@ In this three-part video series from the *Gospel Study Guide*, Elder David A. Be
 </div>
 
 [^1]: Dallin H. Oaks, “[Closing Remarks](https://www.churchofjesuschrist.org/study/general-conference/2026/04/59oaks?lang=eng){ target="_blank" rel="noopener noreferrer" },” April 2026 general conference.
-[^2]: Russell M. Nelson, “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2018, 95.
+[^2]: Russell M. Nelson, “[Revelation for the Church, Revelation for Our Lives](https://www.churchofjesuschrist.org/study/general-conference/2018/04/revelation-for-the-church-revelation-for-our-lives?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2018, 94–95.
 [^3]: David A. Bednar, “[The Spirit of Revelation](https://www.churchofjesuschrist.org/study/general-conference/2011/04/the-spirit-of-revelation?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Ensign* or *Liahona*, May 2011, 88–89.
 [^4]: Dale G. Renlund, “[A Framework for Personal Revelation](https://www.churchofjesuschrist.org/study/general-conference/2022/10/14renlund?lang=eng){ target="_blank" rel="noopener noreferrer" },” *Liahona*, Nov. 2022, 17.
 [^5]: Neal A. Maxwell, “[Meek and Lowly](https://speeches.byu.edu/talks/neal-a-maxwell/meek-lowly/){ target="_blank" rel="noopener noreferrer" }” (Brigham Young University devotional, Oct. 21, 1986), speeches.byu.edu.
