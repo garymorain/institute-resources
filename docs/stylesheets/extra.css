@@ -498,6 +498,79 @@
   background-color: var(--institute-gold-soft);
 }
 
+/* ==========================================================================
+   Comic Strip Gallery (Line upon Line)
+   ========================================================================== */
+
+.comic-strip {
+  background: var(--institute-surface);
+  border: 1px solid var(--institute-border);
+  border-radius: 16px;
+  padding: 1.5rem 1.65rem;
+  margin: 1.25rem 0 1.5rem;
+  box-shadow: var(--institute-shadow);
+}
+
+.comic-strip__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.comic-strip__row {
+  display: grid;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.comic-strip__row--three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.comic-strip__row--two {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.comic-strip__row--closing {
+  grid-template-columns: 0.76fr 1fr 1fr;
+}
+
+.comic-strip__stack {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.comic-panel {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--institute-border);
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.comic-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--institute-shadow-hover);
+  border-color: var(--institute-gold);
+}
+
+.comic-panel p {
+  margin: 0 !important;
+}
+
+.comic-panel a {
+  display: block;
+}
+
+.comic-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* Responsive tweaks */
 @media screen and (max-width: 45em) {
   .institute-hero {
@@ -506,7 +579,14 @@
 
   .lesson-hero,
   .video-feature,
-  .editorial-callout {
+  .editorial-callout,
+  .comic-strip {
     padding: 1.25rem 1.25rem;
+  }
+
+  .comic-strip__row--three,
+  .comic-strip__row--two,
+  .comic-strip__row--closing {
+    grid-template-columns: 1fr;
   }
 }

@@ -268,6 +268,60 @@ In this three-part video series from the *Gospel Study Guide*, Elder David A. Be
 </div>
 </div>
 
+## Line upon Line
+
+Sometimes God reveals things a little at a time.  The story below shows how the Savior answered Joseph's question about his brother Alvin over a period of 13 years.
+
+<div class="comic-strip" markdown>
+<div class="editorial-callout__label">Heaven’s Answer for Alvin · Illustrated Story (Click any panel to enlarge)</div>
+
+<div class="comic-strip__grid" markdown>
+<div class="comic-strip__row comic-strip__row--three" markdown>
+<div class="comic-panel" markdown>
+[![1827, New York: Alvin Smith encourages his brother Joseph Smith Jr. before Alvin passes away unbaptized.](images/heavens-answer-for-alvin/panel-01.jpg)](images/heavens-answer-for-alvin/panel-01.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+<div class="comic-panel" markdown>
+[![Some preachers taught that any who died unbaptized went to hell, declaring Alvin lost forever.](images/heavens-answer-for-alvin/panel-02.jpg)](images/heavens-answer-for-alvin/panel-02.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+<div class="comic-panel" markdown>
+[![Joseph refused to believe Alvin was wicked, yet wondered what happened to him.](images/heavens-answer-for-alvin/panel-03.jpg)](images/heavens-answer-for-alvin/panel-03.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+</div>
+
+<div class="comic-strip__row comic-strip__row--two" markdown>
+<div class="comic-panel" markdown>
+[![1832, Hiram, Ohio: Five years later, Joseph Smith and Sidney Rigdon search the scriptures and ask how heaven could hold only one fate.](images/heavens-answer-for-alvin/panel-04.jpg)](images/heavens-answer-for-alvin/panel-04.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+<div class="comic-panel" markdown>
+[![God reveals three kingdoms of glory, showing Alvin is safe from hell—yet Joseph still wonders which kingdom Alvin is in.](images/heavens-answer-for-alvin/panel-05.jpg)](images/heavens-answer-for-alvin/panel-05.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+</div>
+
+<div class="comic-strip__row comic-strip__row--closing" markdown>
+<div class="comic-strip__stack" markdown>
+<div class="comic-panel" markdown>
+[![1836, Kirtland Temple: Four years later, Joseph sees Alvin in the celestial kingdom, God’s highest heaven.](images/heavens-answer-for-alvin/panel-06.jpg)](images/heavens-answer-for-alvin/panel-06.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+<div class="comic-panel" markdown>
+[![God’s voice answers that those who died without the gospel yet would have received it inherit the celestial kingdom; Joseph wonders how an unbaptized man can meet God’s law of baptism.](images/heavens-answer-for-alvin/panel-07.jpg)](images/heavens-answer-for-alvin/panel-07.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+</div>
+<div class="comic-panel" markdown>
+[![1840, Nauvoo: Four years later, God reveals baptism for the dead, and Hyrum Smith is baptized in Alvin’s place.](images/heavens-answer-for-alvin/panel-08.jpg)](images/heavens-answer-for-alvin/panel-08.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+<div class="comic-panel" markdown>
+[![From 1827 to 1840, God answered Joseph’s grief line upon line: 1827 Question, 1832 Not in Hell, 1836 Celestial Heir, 1840 Proxy Baptism.](images/heavens-answer-for-alvin/panel-09.jpg)](images/heavens-answer-for-alvin/panel-09.jpg){ target="_blank" rel="noopener noreferrer" }
+</div>
+</div>
+</div>
+</div>
+
+<div class="editorial-callout" markdown>
+<div class="editorial-callout__label">Question to Ponder</div>
+
+What other gospel teachings can you think of that were revealed gradually over time?
+</div>
+
 ## Key Scriptures & Further Reading
 
 <div class="grid cards" markdown>
