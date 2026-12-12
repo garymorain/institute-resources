@@ -53,4 +53,12 @@ Explore foundational doctrines of the restored gospel of Jesus Christ through th
 
     [:octicons-arrow-right-24: Open Lesson 2](lesson-02.md)
 
+-   :material-book-open-variant:{ .lg .middle } **Lesson 3: God the Eternal Father**
+
+    ---
+
+    Knowing the nature and love of our Heavenly Father, our divine identity as His spirit children, His role as Supreme Creator and Author of the plan of salvation, and drawing near to Him.
+
+    [:octicons-arrow-right-24: Open Lesson 3](lesson-03.md)
+
 </div>

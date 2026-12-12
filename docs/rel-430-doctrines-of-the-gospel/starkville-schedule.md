@@ -22,7 +22,7 @@ title: "Starkville Schedule (Spring 2027)"
 | **Jan 12** | *Opening Social Party* |
 | **Jan 19** | [Lesson 1 — Divine Truth](lesson-01.md) |
 | **Jan 26** | [Lesson 2 — Revelation: Avenue to Truth](lesson-02.md) |
-| **Feb 2** | Lesson 3 — God the Eternal Father |
+| **Feb 2** | [Lesson 3 — God the Eternal Father](lesson-03.md) |
 | **Feb 9** | Lesson 4 — Jesus Christ, the Son of God |
 | **Feb 16** | Lesson 5 — The Holy Ghost |
 | **Feb 23** | Lesson 6 — Our Premortal Life |

@@ -20,8 +20,8 @@ title: "Lesson 2: Revelation: Avenue to Truth"
 
 - Can I receive revelation?
 - What can I receive revelation about?
-- How do I know if I have a testimony?
-- How do I know if my thoughts are revelation?
+- What are different ways I can receive revelation?
+- How do I know if I am receiving revelation?
 - How do I prepare myself to qualify for and receive revelation?
 - What does it mean that God reveals things “line upon line”?
 
