@@ -3,7 +3,7 @@ icon: lucide/book-open
 title: "Lesson 2: Revelation: Avenue to Truth"
 ---
 
-<div class="lesson-hero" markdown>
+<div class="lesson-hero" data-lesson-theme="crimson" markdown>
 <span class="lesson-hero__eyebrow">Doctrines of the Gospel · Religion 430 · Lesson 2</span>
 
 # Revelation: Avenue to Truth

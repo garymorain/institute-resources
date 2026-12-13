@@ -8,11 +8,25 @@
 :root {
   --md-text-font: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --institute-serif: "Lora", Georgia, "Times New Roman", serif;
-  --institute-teal: #1d4e5f;
-  --institute-teal-deep: #153946;
-  --institute-teal-soft: #e8f1f4;
+}
+
+/* Shared semantic tokens evaluated on <body> so per-lesson themes override cleanly */
+[data-md-color-scheme] {
+  --institute-primary: #1d4e5f;
+  --institute-primary-deep: #153946;
+  --institute-primary-light: #235d70;
+  --institute-primary-soft: #e8f1f4;
+  --institute-teal: var(--institute-primary);
+  --institute-teal-deep: var(--institute-primary-deep);
+  --institute-teal-soft: var(--institute-primary-soft);
   --institute-gold: #c68b3c;
   --institute-gold-soft: #fbf4e8;
+  --institute-header-bg: linear-gradient(135deg, var(--institute-primary-deep) 0%, var(--institute-primary) 65%, var(--institute-primary-light) 100%);
+  --institute-header-shadow: 0 2px 14px rgba(15, 39, 48, 0.18);
+  --institute-hero-accent: var(--institute-gold);
+  --institute-heading-underline: var(--institute-gold);
+  --institute-callout-accent: var(--institute-gold);
+  --institute-card-hover-border: var(--institute-gold);
   --institute-surface: #ffffff;
   --institute-bg: #fcfaf7;
   --institute-border: #e7e1d8;
@@ -22,16 +36,16 @@
 
 /* Light mode palette */
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: #1d4e5f;
+  --md-primary-fg-color: var(--institute-primary);
   --md-primary-fg-color--light: #2b697e;
-  --md-primary-fg-color--dark: #153946;
+  --md-primary-fg-color--dark: var(--institute-primary-deep);
   --md-primary-bg-color: #ffffff;
   --md-accent-fg-color: #b57728;
   --md-accent-fg-color--transparent: rgba(198, 139, 60, 0.12);
   --md-default-bg-color: #fcfaf7;
   --md-default-fg-color: #1f2933;
   --md-default-fg-color--light: #4b5563;
-  --md-typeset-a-color: #1d4e5f;
+  --md-typeset-a-color: var(--institute-primary);
 }
 
 /* Dark mode palette */
@@ -44,10 +58,12 @@
   --md-default-bg-color: #121920;
   --md-default-fg-color: #e8eef2;
   --md-default-fg-color--light: #a6b4c0;
-  --md-typeset-a-color: #7cc4db;
-  --institute-teal: #7cc4db;
-  --institute-teal-deep: #153946;
-  --institute-teal-soft: rgba(124, 196, 219, 0.12);
+  --md-typeset-a-color: var(--institute-primary);
+  --institute-primary: #7cc4db;
+  --institute-primary-deep: #153946;
+  --institute-primary-light: #235d70;
+  --institute-primary-soft: rgba(124, 196, 219, 0.12);
+  --institute-header-bg: linear-gradient(135deg, #153946 0%, #1d4e5f 65%, #235d70 100%);
   --institute-gold: #e4ad61;
   --institute-gold-soft: rgba(228, 173, 97, 0.12);
   --institute-surface: #1a242e;
@@ -59,9 +75,9 @@
 
 /* Header & Tabs polish */
 .md-header {
-  background: linear-gradient(135deg, #153946 0%, #1d4e5f 65%, #235d70 100%);
+  background: var(--institute-header-bg);
   color: #ffffff;
-  box-shadow: 0 2px 14px rgba(15, 39, 48, 0.18);
+  box-shadow: var(--institute-header-shadow);
 }
 
 .md-header__title,
@@ -92,7 +108,7 @@
 }
 
 .md-tabs {
-  background: #153946;
+  background: var(--institute-primary-deep);
   color: #ffffff;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -151,7 +167,7 @@
   bottom: -2px;
   width: 3rem;
   height: 2px;
-  background: var(--institute-gold);
+  background: var(--institute-heading-underline);
 }
 
 .md-typeset h3 {
@@ -263,7 +279,7 @@
 .lesson-hero {
   background: var(--institute-surface);
   border: 1px solid var(--institute-border);
-  border-top: 4px solid var(--institute-gold);
+  border-top: 4px solid var(--institute-hero-accent);
   border-radius: 14px;
   padding: 1.65rem 1.85rem;
   margin: 0.25rem 0 2rem;
@@ -310,7 +326,7 @@
 .md-typeset .grid.cards > ul > li:hover {
   transform: translateY(-2px);
   box-shadow: var(--institute-shadow-hover);
-  border-color: var(--institute-gold);
+  border-color: var(--institute-card-hover-border);
 }
 
 .md-typeset .grid.cards > ul > li hr {
@@ -350,7 +366,7 @@
 .editorial-callout {
   background: var(--institute-surface);
   border: 1px solid var(--institute-border);
-  border-left: 4px solid var(--institute-gold);
+  border-left: 4px solid var(--institute-callout-accent);
   border-radius: 12px;
   padding: 1.4rem 1.65rem;
   margin: 1.4rem 0;
@@ -434,7 +450,7 @@
   color: var(--md-default-fg-color);
   margin: 0.5rem 0 1rem;
   padding-left: 1.15rem;
-  border-left: 3px solid var(--institute-gold);
+  border-left: 3px solid var(--institute-callout-accent);
 }
 
 .prophetic-attribution {
@@ -554,7 +570,7 @@
 .comic-panel:hover {
   transform: translateY(-2px);
   box-shadow: var(--institute-shadow-hover);
-  border-color: var(--institute-gold);
+  border-color: var(--institute-card-hover-border);
 }
 
 .comic-panel p {

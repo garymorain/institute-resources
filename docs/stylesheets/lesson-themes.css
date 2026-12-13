@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Per-Lesson Color Theme Presets
+   ==========================================================================
+   Apply any theme to a lesson page by adding `data-lesson-theme="<name>"`
+   to its hero container:
+
+     <div class="lesson-hero" data-lesson-theme="crimson" markdown>
+
+   Each theme only overrides semantic color tokens; all layout, header,
+   navigation, card, and callout styles in extra.css adapt automatically
+   (including across Zensical's instant navigation).
+   ========================================================================== */
+
+/* Shared accent behavior for any themed lesson */
+body:has([data-lesson-theme]) {
+  --institute-hero-accent: var(--institute-primary);
+  --institute-heading-underline: linear-gradient(90deg, var(--institute-primary), var(--institute-gold));
+  --institute-callout-accent: var(--institute-primary);
+  --institute-card-hover-border: var(--institute-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Crimson — Heritage Christmas Red + Soft Gold (Lesson 2)
+   -------------------------------------------------------------------------- */
+body[data-md-color-scheme="default"]:has([data-lesson-theme="crimson"]) {
+  --institute-primary: #8c232d;
+  --institute-primary-deep: #661820;
+  --institute-primary-light: #a62c37;
+  --institute-primary-soft: #f9ecee;
+  --md-primary-fg-color--light: #a62c37;
+  --institute-header-shadow: 0 2px 14px rgba(74, 18, 24, 0.22);
+  --institute-shadow: 0 6px 24px rgba(102, 24, 32, 0.06);
+  --institute-shadow-hover: 0 12px 30px rgba(102, 24, 32, 0.12);
+}
+
+body[data-md-color-scheme="slate"]:has([data-lesson-theme="crimson"]) {
+  --institute-primary: #e58a93;
+  --institute-primary-deep: #4a1218;
+  --institute-primary-light: #82222c;
+  --institute-primary-soft: rgba(229, 138, 147, 0.14);
+  --institute-hero-accent: #c84b57;
+  --institute-header-bg: linear-gradient(135deg, #4a1218 0%, #6b1a23 62%, #82222c 100%);
+  --md-primary-fg-color: #661820;
+  --md-primary-fg-color--light: #8c232d;
+  --md-primary-fg-color--dark: #4a1218;
+}
