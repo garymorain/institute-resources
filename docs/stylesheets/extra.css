@@ -275,6 +275,168 @@
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
 }
 
+/* Home Hero: Upcoming Lesson Buttons (Starkville & Tupelo) */
+.next-lesson-section {
+  margin: 0 0 1.25rem;
+}
+
+.next-lesson-section__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 0.65rem;
+}
+
+.next-lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.institute-hero a.next-lesson-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  border-radius: 14px;
+  background: rgba(255, 252, 247, 0.97);
+  border: 1.5px solid rgba(243, 200, 130, 0.48);
+  color: #153946;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(10, 29, 36, 0.22);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.institute-hero a.next-lesson-btn:hover,
+.institute-hero a.next-lesson-btn:focus-visible {
+  transform: translateY(-2px);
+  background: #ffffff;
+  border-color: #e4ad61;
+  color: #153946;
+  box-shadow: 0 12px 28px rgba(10, 29, 36, 0.3), 0 0 0 2px rgba(228, 173, 97, 0.35);
+  outline: none;
+}
+
+.next-lesson-btn__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.next-lesson-btn__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.38rem;
+}
+
+.next-lesson-btn__city {
+  display: inline-flex;
+  align-items: center;
+  background: #e0a34d;
+  color: #132c36;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.16rem 0.6rem;
+  border-radius: 999px;
+}
+
+.next-lesson-btn__date {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #425a64;
+}
+
+.next-lesson-btn__title {
+  display: block;
+  font-family: var(--institute-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.32;
+  color: #153946;
+}
+
+.next-lesson-btn__note {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #5b6d75;
+}
+
+.next-lesson-btn__note[hidden] {
+  display: none;
+}
+
+.next-lesson-btn__arrow {
+  flex: 0 0 auto;
+  width: 2.05rem;
+  height: 2.05rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fbf0dc;
+  color: #9a6319;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: transform 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.institute-hero a.next-lesson-btn:hover .next-lesson-btn__arrow,
+.institute-hero a.next-lesson-btn:focus-visible .next-lesson-btn__arrow {
+  background: #e0a34d;
+  color: #132c36;
+  transform: translateX(2px);
+}
+
+.institute-hero a.next-lesson-btn.next-lesson-btn--pending {
+  opacity: 0.94;
+}
+
+/* Dark mode harmony for hero upcoming-lesson buttons */
+[data-md-color-scheme="slate"] .institute-hero a.next-lesson-btn {
+  background: rgba(14, 31, 39, 0.78);
+  border-color: rgba(228, 173, 97, 0.42);
+  color: #f4f7f9;
+}
+
+[data-md-color-scheme="slate"] .institute-hero a.next-lesson-btn:hover,
+[data-md-color-scheme="slate"] .institute-hero a.next-lesson-btn:focus-visible {
+  background: rgba(14, 31, 39, 0.94);
+  border-color: #e4ad61;
+  color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] .next-lesson-btn__date {
+  color: #b7c9d2;
+}
+
+[data-md-color-scheme="slate"] .next-lesson-btn__title {
+  color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] .next-lesson-btn__note {
+  color: #a6b9c3;
+}
+
+[data-md-color-scheme="slate"] .next-lesson-btn__arrow {
+  background: rgba(228, 173, 97, 0.18);
+  color: #f3c882;
+}
+
+[data-md-color-scheme="slate"] .institute-hero a.next-lesson-btn:hover .next-lesson-btn__arrow,
+[data-md-color-scheme="slate"] .institute-hero a.next-lesson-btn:focus-visible .next-lesson-btn__arrow {
+  background: #e4ad61;
+  color: #132c36;
+}
+
 /* Sub-page Lesson / Course Banner */
 .lesson-hero {
   background: var(--institute-surface);
@@ -591,6 +753,10 @@
 @media screen and (max-width: 45em) {
   .institute-hero {
     padding: 2rem 1.4rem;
+  }
+
+  .next-lesson-grid {
+    grid-template-columns: 1fr;
   }
 
   .lesson-hero,

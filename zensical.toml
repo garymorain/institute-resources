@@ -20,7 +20,7 @@ extra_css = [
   "stylesheets/extra.css",
   "stylesheets/lesson-themes.css",
 ]
-# extra_javascript = ["javascripts/extra.js"]
+extra_javascript = ["javascripts/upcoming-lessons.js"]
 
 [project.theme]
 # variant = "classic"

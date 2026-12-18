@@ -11,10 +11,44 @@ hide:
 
 # Gather, Learn, and Draw Closer to Jesus Christ
 
-Welcome to the Starkville and Tupelo Institute of Religion. Explore weekly lesson guides, prophetic insights, scripture study resources, and schedules for our YSA classes in both communities.
+Welcome to the Starkville and Tupelo Institute of Religion. Jump straight into this week's lesson for your class, or explore schedules and study guides below.
+
+<div class="next-lesson-section">
+  <div class="next-lesson-section__label">Next Lesson</div>
+  <div class="next-lesson-grid">
+    <a class="next-lesson-btn"
+       href="rel-430-doctrines-of-the-gospel/starkville-schedule/"
+       data-upcoming-lesson
+       data-schedule-url="rel-430-doctrines-of-the-gospel/starkville-schedule/">
+      <span class="next-lesson-btn__body">
+        <span class="next-lesson-btn__meta">
+          <span class="next-lesson-btn__city">Starkville</span>
+          <span class="next-lesson-btn__date" data-lesson-date>Tuesdays · 7:00 PM</span>
+        </span>
+        <span class="next-lesson-btn__title" data-lesson-title>Upcoming Lesson</span>
+        <span class="next-lesson-btn__note" data-lesson-note hidden></span>
+      </span>
+      <span class="next-lesson-btn__arrow" aria-hidden="true">&rarr;</span>
+    </a>
+    <a class="next-lesson-btn"
+       href="rel-430-doctrines-of-the-gospel/tupelo-schedule/"
+       data-upcoming-lesson
+       data-schedule-url="rel-430-doctrines-of-the-gospel/tupelo-schedule/">
+      <span class="next-lesson-btn__body">
+        <span class="next-lesson-btn__meta">
+          <span class="next-lesson-btn__city">Tupelo</span>
+          <span class="next-lesson-btn__date" data-lesson-date>Mondays · 6:30 PM</span>
+        </span>
+        <span class="next-lesson-btn__title" data-lesson-title>Upcoming Lesson</span>
+        <span class="next-lesson-btn__note" data-lesson-note hidden></span>
+      </span>
+      <span class="next-lesson-btn__arrow" aria-hidden="true">&rarr;</span>
+    </a>
+  </div>
+</div>
 
 <div class="institute-hero__actions" markdown>
-[Explore Religion 430](rel-430-doctrines-of-the-gospel/index.md){ .md-button .md-button--primary }
+[Explore Religion 430](rel-430-doctrines-of-the-gospel/index.md){ .md-button }
 </div>
 </div>
 
