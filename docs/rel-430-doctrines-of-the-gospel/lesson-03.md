@@ -326,12 +326,6 @@ Select a passage below to explore what the scriptures reveal about Heavenly Fath
 
     [:octicons-link-external-16: Explore Videos](https://www.churchofjesuschrist.org/media/collection/godhead-topic){ target="_blank" rel="noopener noreferrer" }
 
--   :material-music-note-outline:{ .lg .middle } **Hymns About Heavenly Father**
-
-    ---
-
-    Even little children can become acquainted with God the Father and feel a closeness with Him. You could sing songs such as “[I Am a Child of God](https://www.churchofjesuschrist.org/study/manual/hymns/i-am-a-child-of-god?lang=eng){ target="_blank" rel="noopener noreferrer" }” (*Hymns*, no. 301), “[I Know My Father Lives](https://www.churchofjesuschrist.org/study/manual/hymns/i-know-my-father-lives?lang=eng){ target="_blank" rel="noopener noreferrer" }” (*Hymns*, no. 302), or “[Teach Me to Walk in the Light](https://www.churchofjesuschrist.org/study/manual/hymns/teach-me-to-walk-in-the-light?lang=eng){ target="_blank" rel="noopener noreferrer" }” (*Hymns*, no. 304). Then discuss what they learn about Heavenly Father from these songs.
-
 -   :material-compass-outline:{ .lg .middle } **Promised Blessings to the Faithful**
 
     ---
@@ -378,6 +372,22 @@ Select a passage below to explore what the scriptures reveal about Heavenly Fath
     In word and in deed Jesus was trying to reveal and make personal to us the true nature of His Father, our Father in Heaven (October 2003 general conference).
 
     [:octicons-link-external-16: Read or watch “The Grandeur of God”](https://www.churchofjesuschrist.org/study/general-conference/2003/10/the-grandeur-of-god?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-microphone-variant:{ .lg .middle } **Elder Jeffrey R. Holland · The Only True God and Jesus Christ Whom He Hath Sent**
+
+    ---
+
+    We declare it is self-evident from the scriptures that the Father, the Son, and the Holy Ghost are separate persons, three divine beings (October 2007 general conference).
+
+    [:octicons-link-external-16: Read or watch “The Only True God and Jesus Christ Whom He Hath Sent”](https://www.churchofjesuschrist.org/study/general-conference/2007/10/the-only-true-god-and-jesus-christ-whom-he-hath-sent?lang=eng){ target="_blank" rel="noopener noreferrer" }
+
+-   :material-newspaper-variant-outline:{ .lg .middle } **Elder Quentin L. Cook · The Doctrine of the Father**
+
+    ---
+
+    One of the sweetest and most fundamental truths revealed as part of the Restoration relates to the nature of our Heavenly Father and His personal connection to every person who comes to earth (*Ensign*, February 2012).
+
+    [:octicons-link-external-16: Read “The Doctrine of the Father”](https://www.churchofjesuschrist.org/study/ensign/2012/02/the-doctrine-of-the-father?lang=eng){ target="_blank" rel="noopener noreferrer" }
 
 -   :material-microphone-variant:{ .lg .middle } **Elder Dale G. Renlund · That I Might Draw All Men unto Me**
 
