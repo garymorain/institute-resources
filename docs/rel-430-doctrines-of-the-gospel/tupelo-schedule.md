@@ -3,8 +3,15 @@ icon: lucide/calendar
 title: "Tupelo Schedule (Spring 2027)"
 ---
 
-<div class="lesson-hero" markdown>
-<span class="lesson-hero__eyebrow">Tupelo · Spring 2027</span>
+<div class="lesson-hero lesson-hero--schedule" data-printable-schedule markdown>
+<div class="lesson-hero__top">
+  <span class="lesson-hero__eyebrow">Tupelo · Spring 2027</span>
+  <button type="button" class="print-schedule-btn" data-print-schedule aria-label="Print Tupelo schedule on one page">
+    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+    <span>Print Schedule</span>
+  </button>
+  <span class="print-only-url" aria-hidden="true">institute.garymorain.com</span>
+</div>
 
 # Doctrines of the Gospel (Religion 430)
 
@@ -24,7 +31,7 @@ title: "Tupelo Schedule (Spring 2027)"
 | **Dec 21** | *Christmas Party* |
 | **Dec 28** | [Lesson 3 — God the Eternal Father](lesson-03.md) |
 | **Jan 4** | [Lesson 4 — Jesus Christ, the Son of God](lesson-04.md) |
-| **Jan 11** | Lesson 5 — The Holy Ghost |
+| **Jan 11** | [Lesson 5 — The Holy Ghost](lesson-05.md) |
 | **Jan 18** | Lesson 6 — Our Premortal Life |
 | **Jan 25** | Lesson 7 — The Creation |
 | **Feb 1** | Lesson 8 — The Fall |
@@ -45,6 +52,8 @@ title: "Tupelo Schedule (Spring 2027)"
 | **May 17** | Lesson 22 — The Apostasy |
 | **May 24** | *Class Party* |
 | **May 31** | *No Class — Memorial Day* |
+
+<div class="no-print" markdown>
 
 ## Class Preparation Material
 
@@ -69,3 +78,5 @@ Institute Graduation signifies achievement in gospel learning and understanding.
 
     - *All scripture-based courses that a student has completed that began prior to August 1, 2015, will be counted toward the Cornerstone requirements for graduation. Also, all credits earned prior to August 1, 2015, can still be used for graduation.*
     - **BYU Transfer Credit:** 75% attendance or more, 75% reading of preparation material, and completion of an Elevated Learning Activity.
+
+</div>

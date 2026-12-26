@@ -14,6 +14,7 @@ nav = [
     { "Lesson 2: Revelation: Avenue to Truth" = "rel-430-doctrines-of-the-gospel/lesson-02.md" },
     { "Lesson 3: God the Eternal Father" = "rel-430-doctrines-of-the-gospel/lesson-03.md" },
     { "Lesson 4: Jesus Christ, the Son of God" = "rel-430-doctrines-of-the-gospel/lesson-04.md" },
+    { "Lesson 5: The Holy Ghost" = "rel-430-doctrines-of-the-gospel/lesson-05.md" },
   ] },
 ]
 
@@ -21,7 +22,10 @@ extra_css = [
   "stylesheets/extra.css",
   "stylesheets/lesson-themes.css",
 ]
-extra_javascript = ["javascripts/upcoming-lessons.js"]
+extra_javascript = [
+  "javascripts/upcoming-lessons.js",
+  "javascripts/print-schedule.js",
+]
 
 [project.theme]
 # variant = "classic"

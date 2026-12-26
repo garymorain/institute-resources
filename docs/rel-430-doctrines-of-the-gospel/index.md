@@ -69,4 +69,12 @@ Explore foundational doctrines of the restored gospel of Jesus Christ through th
 
     [:octicons-arrow-right-24: Open Lesson 4](lesson-04.md)
 
+-   :material-book-open-variant:{ .lg .middle } **Lesson 5: The Holy Ghost**
+
+    ---
+
+    The third member of the Godhead, His roles as Comforter, revelator, sanctifier, and Holy Spirit of Promise, discerning truth, and receiving His constant companionship.
+
+    [:octicons-arrow-right-24: Open Lesson 5](lesson-05.md)
+
 </div>

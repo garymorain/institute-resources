@@ -30,7 +30,7 @@ Part of [Doctrines of the Gospel (Religion 430)](index.md) — discovering etern
 
     ---
 
-    The scriptures define truth as knowledge of things as they are, and as they were, and as they are to come ([D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" }). Truth also refers to light and revelation from heaven.
+    The scriptures define truth as knowledge of things as they are, and as they were, and as they are to come ([Doctrine and Covenants 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" }). Truth also refers to light and revelation from heaven.
 
     [:octicons-link-external-16: Guide to the Scriptures: Truth](https://www.churchofjesuschrist.org/study/scriptures/gs/truth?lang=eng){ target="_blank" rel="noopener noreferrer" }
 
@@ -137,7 +137,7 @@ Select a teaching below to explore how modern prophets connect faith, study, sci
 
 === "Scriptural vs. Machine Intelligence"
 
-    **Transformation vs. information.** Scripture teaches that “the glory of God is intelligence, or, in other words, light and truth” ([D&C 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" }). Machines lack moral agency, conscience, and the Light of Christ; scriptural intelligence cleaves to light and truth and requires spiritual effort.
+    **Transformation vs. information.** Scripture teaches that “the glory of God is intelligence, or, in other words, light and truth” ([Doctrine and Covenants 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" }). Machines lack moral agency, conscience, and the Light of Christ; scriptural intelligence cleaves to light and truth and requires spiritual effort.
 
     <div class="prophetic-quote">
     “Technology can inform us, but without the Spirit, it cannot transform our nature or our being.”
@@ -249,7 +249,7 @@ When we truly understand who we are, we can approach AI and other new technologi
 
     ---
 
-    [Jacob 4:13](https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p13#p13){ target="_blank" rel="noopener noreferrer" } (truth is things as they really are) · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } (truth is given line upon line) · [D&C 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" } (truth defined) · [D&C 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" } (intelligence is light and truth) · [D&C 9:8](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=eng&id=p8#p8){ target="_blank" rel="noopener noreferrer" } (studying it out in your mind)
+    [Jacob 4:13](https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/4?lang=eng&id=p13#p13){ target="_blank" rel="noopener noreferrer" } (truth is things as they really are) · [2 Nephi 28:30](https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/28?lang=eng&id=p30#p30){ target="_blank" rel="noopener noreferrer" } (truth is given line upon line) · [Doctrine and Covenants 93:24](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p24#p24){ target="_blank" rel="noopener noreferrer" } (truth defined) · [Doctrine and Covenants 93:29, 36](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=eng&id=p29,p36#p29){ target="_blank" rel="noopener noreferrer" } (intelligence is light and truth) · [Doctrine and Covenants 9:8](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=eng&id=p8#p8){ target="_blank" rel="noopener noreferrer" } (studying it out in your mind)
 
 -   :material-account-voice:{ .lg .middle } **President Dallin H. Oaks · Coming Closer to Jesus Christ**
 
