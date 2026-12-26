@@ -27,7 +27,8 @@ Class resources, scripture study guides, prophetic insights, and schedules for Y
 │       ├── tupelo-schedule.md       # Tupelo class schedule
 │       ├── lesson-01.md             # Lesson 1: Divine Truth
 │       ├── lesson-02.md             # Lesson 2: Revelation: Avenue to Truth
-│       └── lesson-03.md             # Lesson 3: God the Eternal Father
+│       ├── lesson-03.md             # Lesson 3: God the Eternal Father
+│       └── lesson-04.md             # Lesson 4: Jesus Christ, the Son of God
 ├── overrides/
 │   └── main.html                    # Template override for GoatCounter analytics
 └── zensical.toml                    # Site configuration and navigation

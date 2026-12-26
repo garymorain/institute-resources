@@ -23,7 +23,7 @@ title: "Tupelo Schedule (Spring 2027)"
 | **Dec 14** | [Lesson 2 — Revelation: Avenue to Truth](lesson-02.md) |
 | **Dec 21** | *Christmas Party* |
 | **Dec 28** | [Lesson 3 — God the Eternal Father](lesson-03.md) |
-| **Jan 4** | Lesson 4 — Jesus Christ, the Son of God |
+| **Jan 4** | [Lesson 4 — Jesus Christ, the Son of God](lesson-04.md) |
 | **Jan 11** | Lesson 5 — The Holy Ghost |
 | **Jan 18** | Lesson 6 — Our Premortal Life |
 | **Jan 25** | Lesson 7 — The Creation |

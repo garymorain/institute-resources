@@ -61,4 +61,12 @@ Explore foundational doctrines of the restored gospel of Jesus Christ through th
 
     [:octicons-arrow-right-24: Open Lesson 3](lesson-03.md)
 
+-   :material-book-open-variant:{ .lg .middle } **Lesson 4: Jesus Christ, the Son of God**
+
+    ---
+
+    His literal divine Sonship, resurrected glory and majesty, premortal calling as Savior, mortal ministry and perfect example, and living apostolic witness.
+
+    [:octicons-arrow-right-24: Open Lesson 4](lesson-04.md)
+
 </div>
