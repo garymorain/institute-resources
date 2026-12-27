@@ -20,6 +20,8 @@ Class resources, scripture study guides, prophetic insights, and schedules for Y
 ├── docs/
 │   ├── CNAME                        # Custom domain (institute.garymorain.com)
 │   ├── index.md                     # Home page
+│   ├── starkville/index.html        # Redirect to Starkville class schedule
+│   ├── tupelo/index.html            # Redirect to Tupelo class schedule
 │   ├── stylesheets/extra.css        # Custom theme styles
 │   └── rel-430-doctrines-of-the-gospel/
 │       ├── index.md                 # Course overview
@@ -29,11 +31,19 @@ Class resources, scripture study guides, prophetic insights, and schedules for Y
 │       ├── lesson-02.md             # Lesson 2: Revelation: Avenue to Truth
 │       ├── lesson-03.md             # Lesson 3: God the Eternal Father
 │       ├── lesson-04.md             # Lesson 4: Jesus Christ, the Son of God
-│       └── lesson-05.md             # Lesson 5: The Holy Ghost
+│       ├── lesson-05.md             # Lesson 5: The Holy Ghost
+│       └── lesson-06.md             # Lesson 6: Our Premortal Life
 ├── overrides/
 │   └── main.html                    # Template override for GoatCounter analytics
 └── zensical.toml                    # Site configuration and navigation
 ```
+
+## Short URLs
+
+Static HTML redirect pages allow students to reach class schedules using short URLs:
+
+- **Starkville Schedule:** https://institute.garymorain.com/starkville/ → `/rel-430-doctrines-of-the-gospel/starkville-schedule/`
+- **Tupelo Schedule:** https://institute.garymorain.com/tupelo/ → `/rel-430-doctrines-of-the-gospel/tupelo-schedule/`
 
 ## Local Development
 

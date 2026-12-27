@@ -77,4 +77,12 @@ Explore foundational doctrines of the restored gospel of Jesus Christ through th
 
     [:octicons-arrow-right-24: Open Lesson 5](lesson-05.md)
 
+-   :material-book-open-variant:{ .lg .middle } **Lesson 6: Our Premortal Life**
+
+    ---
+
+    Our eternal identity as spirit children of heavenly parents, the Grand Council in Heaven, Jesus Christ chosen as Savior, moral agency, and the 1909 First Presidency statement *The Origin of Man*.
+
+    [:octicons-arrow-right-24: Open Lesson 6](lesson-06.md)
+
 </div>

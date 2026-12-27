@@ -91,7 +91,7 @@ To know that Jesus is the Christ, the Son of the living God, is imperative for a
     - Jesus Christ is the rock upon which we must build our foundation in order to overcome the temptations of Satan (see [Helaman 5:12](https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=eng&id=p12#p12){ target="_blank" rel="noopener noreferrer" }; [Psalm 18:2](https://www.churchofjesuschrist.org/study/scriptures/ot/ps/18?lang=eng&id=p2#p2){ target="_blank" rel="noopener noreferrer" }; [1 Nephi 15:15](https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15?lang=eng&id=p15#p15){ target="_blank" rel="noopener noreferrer" }).
 
 !!! note "Looking Ahead in Religion 430"
-    Subsequent lessons in this course explore several of Jesus Christ’s essential roles in greater depth—including *Our Premortal Life* (Lesson 6), *The Creation* (Lesson 7), *The Atonement of Jesus Christ* (Lesson 9), *Faith, a Power That Centers in Christ* (Lesson 13), and *Repentance* (Lesson 14).
+    Subsequent lessons in this course explore several of Jesus Christ’s essential roles in greater depth—including [Lesson 6: Our Premortal Life](lesson-06.md), *The Creation* (Lesson 7), *The Atonement of Jesus Christ* (Lesson 9), *Faith, a Power That Centers in Christ* (Lesson 13), and *Repentance* (Lesson 14).
 
 ## Jesus Christ Chosen as Savior
 

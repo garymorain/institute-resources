@@ -32,7 +32,7 @@ title: "Starkville Schedule (Spring 2027)"
 | **Feb 2** | [Lesson 3 — God the Eternal Father](lesson-03.md) |
 | **Feb 9** | [Lesson 4 — Jesus Christ, the Son of God](lesson-04.md) |
 | **Feb 16** | [Lesson 5 — The Holy Ghost](lesson-05.md) |
-| **Feb 23** | Lesson 6 — Our Premortal Life |
+| **Feb 23** | [Lesson 6 — Our Premortal Life](lesson-06.md) |
 | **Mar 2** | Lesson 7 — The Creation |
 | **Mar 9** | *Class Party* |
 | **Mar 16** | Lesson 8 — The Fall |
