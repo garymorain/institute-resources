@@ -3,7 +3,7 @@ icon: lucide/book-open
 title: "Lesson 4: Jesus Christ, the Son of God"
 ---
 
-<div class="lesson-hero" markdown>
+<div class="lesson-hero" data-lesson-theme="yellow" markdown>
 <span class="lesson-hero__eyebrow">Doctrines of the Gospel · Religion 430 · Lesson 4</span>
 
 # Jesus Christ, the Son of God

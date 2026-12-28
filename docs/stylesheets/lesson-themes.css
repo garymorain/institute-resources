@@ -70,3 +70,81 @@ body[data-md-color-scheme="slate"]:has([data-lesson-theme="evergreen"]) {
   --md-primary-fg-color--light: #22543d;
   --md-primary-fg-color--dark: #143526;
 }
+
+/* --------------------------------------------------------------------------
+   Yellow — Radiant Sunlit Yellow + Warm Gold (Lesson 4)
+   -------------------------------------------------------------------------- */
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) {
+  --institute-primary: #8f6400;
+  --institute-primary-deep: #d6a200;
+  --institute-primary-light: #f7ce3e;
+  --institute-primary-soft: #fef9db;
+  --institute-hero-accent: #eab308;
+  --institute-heading-underline: linear-gradient(90deg, #eab308, #ca8a04);
+  --institute-callout-accent: #eab308;
+  --institute-card-hover-border: #eab308;
+  --institute-header-bg: linear-gradient(135deg, #e0a800 0%, #f0be1a 62%, #f7ce3e 100%);
+  --md-primary-fg-color: #8f6400;
+  --md-primary-fg-color--light: #ca8a04;
+  --md-primary-fg-color--dark: #6e4c00;
+  --institute-header-shadow: 0 2px 14px rgba(143, 100, 0, 0.20);
+  --institute-shadow: 0 6px 24px rgba(143, 100, 0, 0.08);
+  --institute-shadow-hover: 0 12px 30px rgba(143, 100, 0, 0.16);
+}
+
+/* High-contrast warm ink on the bright yellow light-mode header & tabs */
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header,
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header__title,
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header__topic,
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header__button {
+  color: #241a00;
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header .md-search__button {
+  color: rgba(36, 26, 0, 0.88);
+  background-color: rgba(36, 26, 0, 0.09);
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header .md-search__button:hover,
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header .md-search__button:focus {
+  color: #241a00;
+  background-color: rgba(36, 26, 0, 0.16);
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header .md-search__button::before {
+  background-color: rgba(36, 26, 0, 0.88);
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-header .md-search__button kbd {
+  color: #241a00;
+  background-color: rgba(36, 26, 0, 0.10);
+  border-color: rgba(36, 26, 0, 0.22);
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-tabs {
+  background: #d6a200;
+  color: #241a00;
+  border-bottom: 1px solid rgba(36, 26, 0, 0.14);
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-tabs__link {
+  color: rgba(36, 26, 0, 0.82);
+}
+
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-tabs__link:hover,
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-tabs__link:focus,
+body[data-md-color-scheme="default"]:has([data-lesson-theme="yellow"]) .md-tabs__item--active .md-tabs__link {
+  color: #241a00;
+}
+
+body[data-md-color-scheme="slate"]:has([data-lesson-theme="yellow"]) {
+  --institute-primary: #f5d061;
+  --institute-primary-deep: #423000;
+  --institute-primary-light: #755600;
+  --institute-primary-soft: rgba(245, 208, 97, 0.14);
+  --institute-hero-accent: #eab308;
+  --institute-header-bg: linear-gradient(135deg, #423000 0%, #5e4500 62%, #755600 100%);
+  --md-primary-fg-color: #5e4500;
+  --md-primary-fg-color--light: #8f6400;
+  --md-primary-fg-color--dark: #423000;
+}
