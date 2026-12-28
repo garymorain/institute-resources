@@ -8,13 +8,9 @@ title: "Lesson 4: Jesus Christ, the Son of God"
 
 # Jesus Christ, the Son of God
 
-[:octicons-link-external-16: Doctrines of the Gospel, Ch. 4](https://www.churchofjesuschrist.org/study/manual/doctrines-of-the-gospel-student-manual/4-jesus-christ?lang=eng){ target="_blank" rel="noopener noreferrer" } &nbsp;·&nbsp; 
-
 [:octicons-link-external-16: Guide to the Scriptures: Jesus Christ](https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=eng){ target="_blank" rel="noopener noreferrer" } &nbsp;·&nbsp; 
 
-[:octicons-link-external-16: Gospel Study Guide: Jesus Christ](https://www.churchofjesuschrist.org/study/manual/gospel-topics/jesus-christ-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" } &nbsp;·&nbsp; 
-
-[:octicons-link-external-16: Gospel Topic: Jesus Christ](https://www.churchofjesuschrist.org/study/manual/gospel-topics/jesus-christ?lang=eng){ target="_blank" rel="noopener noreferrer" }
+[:octicons-link-external-16: Gospel Study Guide: Jesus Christ](https://www.churchofjesuschrist.org/study/manual/gospel-topics/jesus-christ-study-guide?lang=eng){ target="_blank" rel="noopener noreferrer" }
 </div>
 
 ## Do you wonder about...?
