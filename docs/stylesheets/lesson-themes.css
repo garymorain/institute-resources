@@ -44,3 +44,29 @@ body[data-md-color-scheme="slate"]:has([data-lesson-theme="crimson"]) {
   --md-primary-fg-color--light: #8c232d;
   --md-primary-fg-color--dark: #4a1218;
 }
+
+/* --------------------------------------------------------------------------
+   Evergreen — Heritage Pine Green + Soft Gold (Lesson 3)
+   -------------------------------------------------------------------------- */
+body[data-md-color-scheme="default"]:has([data-lesson-theme="evergreen"]) {
+  --institute-primary: #22543d;
+  --institute-primary-deep: #173c2b;
+  --institute-primary-light: #2c6a4e;
+  --institute-primary-soft: #eaf3ee;
+  --md-primary-fg-color--light: #2c6a4e;
+  --institute-header-shadow: 0 2px 14px rgba(18, 48, 34, 0.20);
+  --institute-shadow: 0 6px 24px rgba(23, 60, 43, 0.06);
+  --institute-shadow-hover: 0 12px 30px rgba(23, 60, 43, 0.12);
+}
+
+body[data-md-color-scheme="slate"]:has([data-lesson-theme="evergreen"]) {
+  --institute-primary: #7ec49f;
+  --institute-primary-deep: #143526;
+  --institute-primary-light: #296047;
+  --institute-primary-soft: rgba(126, 196, 159, 0.14);
+  --institute-hero-accent: #4f9c76;
+  --institute-header-bg: linear-gradient(135deg, #143526 0%, #1e4b36 62%, #296047 100%);
+  --md-primary-fg-color: #173c2b;
+  --md-primary-fg-color--light: #22543d;
+  --md-primary-fg-color--dark: #143526;
+}

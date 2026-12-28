@@ -3,7 +3,7 @@ icon: lucide/book-open
 title: "Lesson 3: God the Eternal Father"
 ---
 
-<div class="lesson-hero" markdown>
+<div class="lesson-hero" data-lesson-theme="evergreen" markdown>
 <span class="lesson-hero__eyebrow">Doctrines of the Gospel · Religion 430 · Lesson 3</span>
 
 # God the Eternal Father
